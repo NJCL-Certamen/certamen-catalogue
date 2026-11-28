@@ -7,8 +7,10 @@ questions:
       question: "Give a synonym of <latin>grāmen</latin>"
       answer: "<latin>HERBA, PLANTA</latin>"
     boni:
-      - question: ". . . of <latin>hospitium</latin>"
+      - question: "Give a synonym of <latin>hospitium</latin>"
         answer: "<latin>CAUPŌNA</latin>"
+      - question: "Give a synonym of <latin>potentia</latin>"
+        answer: "<latin>POTESTAS / VIS / IUS / IMPERIUM</latin>"
   - tossup:
       question: "Who became the ruler of the universe after he dethroned his father Uranus?"
       answer: "CRONUS"
@@ -46,8 +48,8 @@ questions:
       answer: "<latin>RĪSISSE</latin>"
     boni:
       - question: "Change <latin>rīsisse</latin> to the future tense"
-        answer: "<latin>RĪSŪRUS (-A, -UM) ESSE</latin>"
-      - question: "(If the plural accusative forms are given, slap them on the hand and accept it) Change <latin>rīsūrus esse</latin> to the passive voice"
+        answer: "<latin>RĪSŪRUS (-A, -UM) ESSE (If the plural accusative forms are given, slap them on the hand and accept it)</latin>"
+      - question: "Change <latin>rīsūrus esse</latin> to the passive voice"
         answer: "<latin>RĪSUM ĪRĪ</latin>"
   - tossup:
       question: "Who left his kingdom to the Roman people after his death in 133 BC?"
@@ -56,7 +58,7 @@ questions:
       - question: "What was the name of his kingdom?"
         answer: "PERGAMUM"
       - question: "What tribune proposed a bill to use Attalus’ legacy as land for settlers?"
-        answer: "TI. (SEMPRONIUS) GRACCHUS"
+        answer: "TIBERIUS (SEMPRONIUS) GRACCHUS"
   - tossup:
       question: "Give the Latin noun at the ultimate root of \"champagne.\""
       answer: "<latin>CAMPUS</latin>"
@@ -75,13 +77,13 @@ questions:
         answer: "MENELAÜS"
   - tossup:
       question: "Listen carefully to the following passage about Vestal Virgins, which I will read twice, and answer IN LATIN the question about the passage: <latin>Virginēs Vestālēs, quae ā Pontifice Maximō ēlectae sunt, trīgintā annōs officiīs fungēbantur. Vestāles sacrum ignem cūstōdiēbant et, cum perīculum esset, ignem ad locum tūtum portāvērunt. Nōnnumquam Rōmā ignem extulērunt nē in hostium manūs venīret. Quis Vestālēs ēlegit?</latin>"
-      answer: "PONTIFEX MAXIMUS"
+      answer: "<latin>PONTIFEX MAXIMUS</latin>"
     boni:
-      - question: "Quibus Vestālēs trīgintā <latin>annōs fungēbantur?</latin>"
-        answer: "OFFICIĪS"
+      - question: "<latin>Quibus Vestālēs trīgintā annōs fungēbantur?</latin>"
+        answer: "<latin>OFFICIĪS</latin>"
   - tossup:
       question: "In which Roman province would you have found the following cities? <latin>Camulodunum, Verulamium, Dēva, Eborācum, Londinium</latin>"
-      answer: "<latin>BRITANNIA</latin>/BRITAIN"
+      answer: "<latin>BRITANNIA</latin> / BRITAIN"
     boni:
       - question: "Which of these cities was most northerly? <latin>Pisae, Capua, Tarentum, Beneventum</latin>"
         answer: "<latin>PISAE</latin>"
@@ -137,7 +139,7 @@ questions:
         answer: "SCRIBONIA"
   - tossup:
       question: "What warning did Odysseus give to his men when they landed on the island of Trinacria?"
-      answer: "DON’T SLAUGHTER THE CATTLE OF HELIUS/SUN/APOLLO/HYPERION"
+      answer: "DON’T SLAUGHTER THE CATTLE OF HELIUS / SUN / APOLLO / HYPERION"
     boni:
       - question: "What was Odysseus doing when the his men slaughtered the cattle of Helius for food?"
         answer: "HE WAS SLEEPING"
@@ -145,15 +147,15 @@ questions:
         answer: "THEY ALL DROWNED (IN A SHIPWRECK / IN A STORM)"
   - tossup:
       question: "<latin>Dēscrībāmus nunc proprietātēs dictiōnum in hāc sententiā: “urbem ā prīncipiō rēgēs habuērunt” Quae pars ōrātiōnis est “urbem”?</latin>"
-      answer: "NŌMEN"
+      answer: "<latin>NŌMEN</latin>"
     boni:
-      - question: "“Habuērunt”, dīc persōnam prīmam singulārem"
-        answer: "HABUĪ"
+      - question: "<latin>“Habuērunt”, dīc persōnam prīmam singulārem</latin>"
+        answer: "<latin>HABUĪ</latin>"
       - question: "<latin>Cuius dēclīnātiōnis est “urbem”?</latin>"
-        answer: "TERTIAE / <latin>”URBEM” EST IN TERTIĀ DĒCLĪNĀTIŌNĒ</latin>"
+        answer: "<latin>TERTIAE / ”URBEM” EST IN TERTIĀ DĒCLĪNĀTIŌNĒ</latin>"
   - tossup:
       question: "Which Roman general received an ovation from the Greeks when he announced the liberation of Greece in 196 BC?"
-      answer: "(TI. QUINCTIUS) FLAMININUS"
+      answer: "(T. QUINCTIUS) FLAMININUS"
     boni:
       - question: "Where did he receive this ovation?"
         answer: "CORINTH"

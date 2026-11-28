@@ -3,72 +3,132 @@ year: 1983
 division: "Advanced"
 round: "Semifinals"
 questions:
-
   - tossup:
-      question: "What Roman historian begins a work: Urbem Roman a principio reges habuere?"
+      question: "How many laps did the races at the <latin>Circus Maximus</latin> take?"
+      answer: "SEVEN"
+    boni:
+      - question: "What were the first two colors worn by charioteers?"
+        answer: "RED AND WHITE"
+      - question: "What two colors were temporarily added by Domitian?"
+        answer: "GOLD AND PURPLE"
+  - tossup:
+      question: "Procne and Philomela were the daughters of what king?"
+      answer: "PANDION"
+    boni:
+      - question: "Which of them was married to Tereus?"
+        answer: "PROCNE"
+      - question: "Who was the son of Procne and Tereus?"
+        answer: "ITY(LU)S"
+  - tossup:
+      question: "What is the second person singular perfect active indicative of <latin>cerno</latin>?"
+      answer: "<latin>CREVISTI</latin>"
+    boni:
+      - question: "Change <latin>crevisti</latin> to the passive."
+        answer: "<latin>CRETUS ES</latin>"
+      - question: "Change <latin>crevisti</latin> to the pluperfect subjunctive."
+        answer: "<latin>CREVISSES</latin>"
+  - tossup:
+      question: "Who was the author of <title>The Frogs</title>, <title>The Wasps</title> and <title>The Birds</title>?"
+      answer: "ARISTOPHANES"
+    boni:
+      - question: "What other Greek comedic playwright wrote <title>Arbitration</title>, <title>The Girl from Samos</title>, and <title>The Miser</title>?"
+        answer: "MENANDER"
+      - question: "What Greek satirist wrote <title>Dialogues of the Dead, Dialogues of the Gods</title>, and <title>Icaromenippus</title>?"
+        answer: "LUCIAN"
+  - tossup:
+      question: "At the Battle of Cannae, who were the <latin>volones</latin>?"
+      answer: "SLAVES WHO SERVED AS VOLUNTEERS IN THE ROMAN ARMY"
+    boni:
+      - question: "Where was the army of Varus destroyed in 9 AD?"
+        answer: "THE BATTLE OF THE TEUTOBURG FOREST"
+      - question: "Three legions were destroyed in that battle, and the superstitious Romans never used their numers again. What were the numbers?"
+        answer: "17, 18, AND 19"
+  - tossup:
+      question: "What is the Latin word for “summer”?"
+      answer: "<latin>AESTAS</latin>"
+    boni:
+      - question: "What is the Latin word for “spring”?"
+        answer: "<latin>VER</latin>"
+      - question: "What is the Latin word for “winter”?"
+        answer: "<latin>HIEMS / BRUMA</latin>"
+  - tossup:
+      question: "What is the comparative of <latin>malus</latin>?"
+      answer: "<latin>PEIOR</latin>"
+    boni:
+      - question: "What is the superlative?"
+        answer: "<latin>PESSIMUS</latin>"
+      - question: "What is the antonym of <latin>malus</latin>?"
+        answer: "<latin>BONUS</latin>"
+  - tossup:
+      question: "What armless, sloping chair of the Romans has given its name to the church at which a bishop has his seat of authority?"
+      answer: "<latin>CATHEDRA</latin>"
+    boni:
+      - question: "In the Senate of Cicero's time, the senators sat on <latin>subsellia</latin>. What type of seats were these?"
+        answer: "BENCHES"
+      - question: "What Roman chair had a high, straight back?"
+        answer: "<latin>SOLIUM</latin>"
+  - tossup:
+      question: "Who was the author of the <title>Mostellaria</title>?"
+      answer: "PLAUTUS"
+    boni:
+      - question: "What was Terence's full name?"
+        answer: "PUBLIUS TERENTIUS AFER"
+      - question: "What was Plautus' full name?"
+        answer: "TITUS MACCIUS PLAUTUS"
+  - tossup:
+      question: "Which of the following is not a derivative of <latin>caput</latin>: chapter, chapel, chef, captain?"
+      answer: "CHAPEL"
+    boni:
+      - question: "Which two of the following have the same root: rigid, dirigible, indirect?"
+        answer: "DIRIGIBLE AND INDIRECT"
+      - question: "Which of the following does not have the same root as the others: panic, pantry, companion?"
+        answer: "PANIC"
+  - tossup:
+      question: "What Roman historian begins a work: <latin>Urbem Roman a principio reges habuere</latin>?"
       answer: "TACITUS"
     boni:
       - question: "What is the work?"
-        answer: "THE ANNALS"
-      - question: "What was Tacitus' praenomen?"
+        answer: "THE <title>ANNALS</title> / <latin><title>AB EXCESSU DIVI AUGUSTI</title></latin>"
+      - question: "What was Tacitus' <latin>praenomen</latin>?"
         answer: "WE DON'T KNOW"
-      - question: "."
-        answer: "7711"
   - tossup:
-      question: "With what Roman writer would you associate these words: Bithynia, passer, Sirmio?"
+      question: "With what Roman writer would you associate these words: <latin>Bithynia, passer, Sirmio</latin>?"
       answer: "CATULLUS"
     boni:
-      - question: "."
-        answer: "Give Catullus' full name. GAIUS VALERIUS CATULLUS"
+      - question: "Give Catullus' full name."
+        answer: "GAIUS VALERIUS CATULLUS"
       - question: "Where was his birthplace?"
         answer: "VERONA"
-      - question: "."
-        answer: "5109"
   - tossup:
       question: "In what region of Greece do you find Thebes?"
       answer: "BOEOTIA"
     boni:
-      - question: "Sparta?"
-        answer: "LACEDEMONIA (or LACONICA)"
-      - question: "Mycenae?"
-        answer: "THE ARGOLID"
-      - question: "."
-        answer: "150"
+      - question: "In what region of Greece do you find Sparta?"
+        answer: "LACEDEMONIA / LACONICA (prompt on “PELOPONESSUS”)"
+      - question: "In what region of Greece do you find Mycenae?"
+        answer: "THE ARGOLID (prompt on “PELOPONESSUS”)"
   - tossup:
-      question: "What Latin verb is at the root of the English verb “pardon?"
-      answer: "” DONO"
+      question: "What Latin verb is at the root of the English verb “pardon”?"
+      answer: "<latin>DONO</latin>"
     boni:
-      - question: "."
-        answer: "Using two different constructions with dono, put this sentence into Latin: “He gives the flower to his wife.”"
-      - question: "."
-        answer: "FLOREM UXORI SUAE DONAT."
-      - question: "."
-        answer: "FLORE UXOREM SUAM DONAT. (parallel with Eng. verb “present”)"
-      - question: "."
-        answer: "5641"
+      - question: "Using two different constructions with <latin>dono</latin>, put this sentence into Latin: “He gives the flower to his wife.”"
+        answer: "<latin>FLOREM UXORI SUAE DONAT; FLORE UXOREM SUAM DONAT</latin>"
   - tossup:
-      question: "."
-      answer: "Octavian delivered his grandmother's funeral oration at the age of"
-  - tossup:
-      question: "What was his grandmother's name?"
+      question: "Octavian delivered his grandmother's funeral oration at the age of 12. What was his grandmother's name?"
       answer: "JULIA"
     boni:
       - question: "What kin was she to Julius Caesar?"
         answer: "SISTER"
       - question: "Augustus died on August 19, 14 AD. Where had he deposited his will for safekeeping?"
         answer: "WITH THE VESTAL VIRGINS"
-      - question: "."
-        answer: "673"
   - tossup:
-      question: "Quot fiunt duo et tres?"
-      answer: "QUINQUE"
+      question: "<latin>Quot fiunt duo et tres</latin>?"
+      answer: "<latin>QUINQUE</latin>"
     boni:
-      - question: "Quot fiunt decem minus quattuor?"
-        answer: "SEX"
-      - question: "Quot fiunt duo et septem?"
-        answer: "NOVEM"
-      - question: "."
-        answer: "2885"
+      - question: "<latin>Quot fiunt decem minus quattuor</latin>?"
+        answer: "<latin>SEX</latin>"
+      - question: "<latin>Quot fiunt duo et septem</latin>?"
+        answer: "<latin>NOVEM</latin>"
   - tossup:
       question: "Who loved Syrinx?"
       answer: "PAN"
@@ -77,18 +137,14 @@ questions:
         answer: "PYGMALION"
       - question: "Who fell in love with Adonis when Cupid's arrow scratched her?"
         answer: "VENUS"
-      - question: "."
-        answer: "2552"
   - tossup:
-      question: "What brothers are known as the Atridae?"
+      question: "What brothers are known as the Atreidae?"
       answer: "AGAMEMNON AND MENELAUS"
     boni:
       - question: "What was Menelaüs' kingdom?"
         answer: "SPARTA"
       - question: "What was Agamemnon' kingdom?"
         answer: "MYCENAE"
-      - question: "."
-        answer: "2592"
   - tossup:
       question: "What king sent Aeneas aid from Pallanteum?"
       answer: "EVANDER"
@@ -97,17 +153,11 @@ questions:
         answer: "AMATA"
       - question: "Which of the following figures in the last six booksof the Aeneid dies first? Mezentius, Turnus, Amata, Camilla?"
         answer: "MEZENTIUS"
-      - question: "."
-        answer: "326"
   - tossup:
-      question: "What word would be used to translate “that” in this sentence: “There was no doubt that I was right?"
-      answer: "” QUIN"
+      question: "What word would be used to translate “that” in this sentence: “There was no doubt that I was right”?"
+      answer: "<latin>QUIN</latin>"
     boni:
-      - question: "."
-        answer: "What word would be used to translate “that” in each of these:"
-      - question: "."
-        answer: "“Cicero persuaded me that I should go.” UT"
-      - question: "."
-        answer: "“I fear that I am wrong.” NE"
-      - question: "."
-        answer: "#"
+      - question: "What word would be used to translate “that” in the sentence: Cicero persuaded me that I should go.”"
+        answer: "<latin>UT</latin>"
+      - question: "I fear that I am wrong.”"
+        answer: "<latin>NE</latin>"

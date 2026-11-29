@@ -4,9 +4,6 @@ division: "Advanced"
 round: "Tiebreakers"
 questions:
   - tossup:
-      question: ""
-      answer: "LANGUAGE"
-  - tossup:
       question: "What suffix denotes an inchoative verb?"
       answer: "-SCO"
   - tossup:
@@ -94,16 +91,16 @@ questions:
       question: "Who wrote the <latin>Theogony</latin>?"
       answer: "HESIOD"
   - tossup:
-      question: "What is the other Latin title of the <latin><latin>Ars Poetica</latin></latin>?"
+      question: "What is the other Latin title of the <latin><title>Ars Poetica</title></latin>?"
       answer: "(<latin>EPISTOLA</latin>) <latin>AD PISONES</latin>"
   - tossup:
-      question: "What is the other Latin title of the <latin><latin>Pharsalia</latin></latin>?"
+      question: "What is the other Latin title of the <latin><title>Pharsalia</title></latin>?"
       answer: "BELLUM CIVILE"
   - tossup:
       question: "Whom does Aeneas address as <latin>O terque quaterque beati</latin>?"
       answer: "THOSE WHO DIED DEFENDING TROY"
   - tossup:
-      question: "Who wrote the <latin><latin>Bellum Iugurthinum</latin></latin>?"
+      question: "Who wrote the <latin><title>Bellum Iugurthinum</title></latin>?"
       answer: "GAIUS SALLUSTIUS CRISPUS"
   - tossup:
       question: "What was the full name of the author we call Quintilian?"

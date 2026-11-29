@@ -51,14 +51,15 @@ questions:
         answer: "A"
       - question: "What is the Latin term for the construction style depicted in picture “E”?"
         answer: "<latin>OPUS QUADRĀTUM</latin>"
-  - tossup:
-      question: "In Roman building construction, what was the difference between <latin>laterēs crūdī</latin> and <latin>laterēs coctī</latin>?"
-      answer: "UNBAKED BRICKS AND BAKED (KILN-BURNED) BRICKS"
-    boni:
-      - question: "What type of wall construction featured a face of irregularly shaped stones?"
-        answer: "OPUS INCERTUM"
-      - question: "What type of wall construction featured a face of squared stones?"
-        answer: "OPUS QUADRATUM"
+    alternate:
+      tossup:
+        question: "In Roman building construction, what was the difference between <latin>laterēs crūdī</latin> and <latin>laterēs coctī</latin>?"
+        answer: "UNBAKED BRICKS AND BAKED (KILN-BURNED) BRICKS"
+      boni:
+        - question: "What type of wall construction featured a face of irregularly shaped stones?"
+          answer: "<latin>OPUS INCERTUM</latin>"
+        - question: "What type of wall construction featured a face of squared stones?"
+          answer: "<latin>OPUS QUADRATUM</latin>"
   - tossup:
       question: "Whom did Heracles rescue from eternal oblivion in the Underworld?"
       answer: "THESEUS"
@@ -119,9 +120,9 @@ questions:
       question: "Give an antonym of <latin>melius</latin>"
       answer: "<latin>PĒIUS</latin>"
     boni:
-      - question: ". . . of <latin>magis</latin>"
+      - question: "Give an antonym of <latin>magis</latin>"
         answer: "<latin>MINUS</latin>"
-      - question: ". . . of <latin>summus</latin>"
+      - question: "Give an antonym of <latin>summus</latin>"
         answer: "<latin>ĪMUS, ĪNFIMUS</latin>"
   - tossup:
       question: "What Theban prince killed himself because his fiancé was buried alive in a tomb?"
@@ -133,12 +134,12 @@ questions:
         answer: "EURYDICE"
   - tossup:
       question: "<latin>Dēscrībāmus nunc proprietātēs dictiōnum in hāc sententiā: “Multī hominēs in agrō labōrābant.” Cuius numerī est “agrō”?</latin>"
-      answer: "SINGULĀRIS / IN NUMERŌ <latin>SINGULĀRĪ</latin>"
+      answer: "<latin>SINGULĀRIS / IN NUMERŌ SINGULĀRĪ</latin>"
     boni:
       - question: "<latin>“Multī,” quae pars ōrātiōnis est?</latin>"
-        answer: "ADIECTĪVUM"
-      - question: "“Hominēs,” quō <latin>cāsū est?</latin>"
-        answer: "NŌMINĀTĪVŌ"
+        answer: "<latin>ADIECTĪVUM</latin>"
+      - question: "<latin>“Hominēs,” quō cāsū est?</latin>"
+        answer: "<latin>NŌMINĀTĪVŌ</latin>"
   - tossup:
       question: "Which of the Argonauts lost his life when he was attacked by a wild boar?"
       answer: "IDMON"
@@ -156,9 +157,11 @@ questions:
       - question: "Caesar cut off the hands of Gallic prisoners after he took which final Gallic stronghold?"
         answer: "UXELLODUNUM"
   - tossup:
-      question: "Which of the following, if any, is NOT derived from <latin>crēscō</latin>? increment, miscreant, crescent, decrease, recruit MISCREANT What Latin verb is at the root of “miscreant”?"
-      answer: "<latin>CRĒDŌ</latin>"
+      question: "Which of the following, if any, is NOT derived from <latin>crēscō</latin>? increment, miscreant, crescent, decrease, recruit"
+      answer: "MISCREANT"
     boni:
+      - question: "What Latin verb is at the root of “miscreant”?"
+        answer: "<latin>CRĒDŌ</latin>"
       - question: "What derivative of <latin>crēscō</latin>, often used with respect to finances, means \"to accumulate or increase natural growth or advantage\"?"
         answer: "ACCRUE"
   - tossup:
@@ -166,4 +169,4 @@ questions:
       answer: "DIONYSUS"
     boni:
       - question: "For 5 points each, what new names did Antony give in 37 BC to the twins Cleopatra had borne him?"
-        answer: "ALEXANDER HELIOS & CLEOPATRA SELENE / ALEXANDER SUN & CLEOPATRA MOON"
+        answer: "ALEXANDER HELIOS & CLEOPATRA SELENE // ALEXANDER SUN & CLEOPATRA MOON"

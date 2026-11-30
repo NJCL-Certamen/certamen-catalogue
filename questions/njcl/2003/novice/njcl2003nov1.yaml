@@ -5,7 +5,7 @@ round: "Round 1"
 questions:
   - tossup:
       question: "Give the comparative and superlative forms for the adjective <latin>brevis</latin>"
-      answer: "<latin>BREVIOR, BREVISSIMUS (-A)</latin>"
+      answer: "<latin>BREVIOR, BREVISSIMUS/-A</latin>"
     boni:
       - question: "Give the comparative and superlative forms for the adjective <latin>lāta</latin>"
         answer: "<latin>LĀTIOR, LĀTISSIMA</latin>"
@@ -24,7 +24,7 @@ questions:
       answer: "EITHER DEATH OR VICTORY"
     boni:
       - question: "Translate into English the motto “<latin>Mors Iānua Vītae</latin>.”"
-        answer: "DEATH IS THE DOOR/BEGINNING OF LIFE / TO or FOR LIFE"
+        answer: "DEATH IS THE DOOR / BEGINNING OF / TO / FOR LIFE"
       - question: "Translate into English the motto “<latin>Mors celerrima hostibus</latin>.”"
         answer: "VERY SWIFT DEATH TO THE ENEMY / SWIFTEST DEATH TO ENEMIES"
   - tossup:
@@ -39,9 +39,9 @@ questions:
       question: "What dynasty of emperors ruled from AD 69-96?"
       answer: "FLAVIANS"
     boni:
-      - question: "... from 27 BC to AD 68?"
+      - question: "What dynasty of emperors ruled from 27 BC to AD 68?"
         answer: "JULIO-CLAUDIANS"
-      - question: "... from AD 193 to 235?"
+      - question: "What dynasty of emperors ruled from AD 193 to 235?"
         answer: "SEVERAN"
   - tossup:
       question: "Which of the following verbs, if any, does NOT belong because of conjugation: <latin>pulsō, pingō, parō, secō</latin>?"
@@ -66,7 +66,7 @@ questions:
       - question: "What group chose Claudius to be the emperor of Rome?"
         answer: "PRAETORIAN GUARD"
       - question: "Name one of the three provinces which Claudius added to the Roman Empire"
-        answer: "BRITANNIA/ BRITAIN, THRACIA/ THRACE, AND MAURETANIA"
+        answer: "BRITANNIA / BRITAIN, THRACIA / THRACE, AND MAURETANIA"
   - tossup:
       question: "Say in Latin, “We have come.”"
       answer: "<latin>VĒNIMUS</latin>"
@@ -77,12 +77,12 @@ questions:
         answer: "<latin>VENIĒMUS</latin>"
   - tossup:
       question: "Using your knowledge that <latin>nix</latin> is the Latin word for snow, what or who would be “<latin>hominēs ē nive factī</latin>?”"
-      answer: "SNOWMEN (accept “MEN MADE OF/FROM SNOW)"
+      answer: "SNOWMEN (accept “MEN MADE OF / FROM SNOW)"
     boni:
       - question: "What or who would be “<latin>calceī nivī aptī</latin>?”"
-        answer: "SNOWSHOES (accept “SHOES SUITABLE FOR SNOW)"
+        answer: "SNOWSHOES / SHOES SUITABLE FOR SNOW"
       - question: "<latin>Respondē Latīnē: Vērum aut falsum. Saepe aestāte ningit</latin>"
-        answer: "FALSUM"
+        answer: "<latin>FALSUM</latin>"
   - tossup:
       question: "<latin>Quid Anglicē significat \"decimus\"?</latin>"
       answer: "TENTH"
@@ -136,9 +136,9 @@ questions:
       answer: "POSSESSIVE"
     boni:
       - question: "What use of the genitive case is illustrated in the following phrase? <latin>senex octōgintā annōrum</latin>"
-        answer: "DESCRIPTION/QUALITY"
+        answer: "DESCRIPTION / QUALITY"
       - question: "What use of the genitive case is illustrated in the following phrase? <latin>satis pecūniae</latin>"
-        answer: "PARTITIVE, OF THE WHOLE"
+        answer: "PARTITIVE / OF THE WHOLE"
   - tossup:
       question: "What Latin verb with what meaning is the root of “entity,” “present,” and “interest?”"
       answer: "<latin>SUM, ESSE</latin> - TO BE"

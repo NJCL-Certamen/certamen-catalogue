@@ -5,20 +5,20 @@ round: "Round 1"
 questions:
   - tossup:
       question: "Give an antonym of <latin>dīvitiae</latin>"
-      answer: "<latin>PAUPERTĀS, PAUPERIĒS, EGESTĀS, INOPIA</latin>"
+      answer: "<latin>PAUPERTĀS / PAUPERIĒS / EGESTĀS / INOPIA</latin>"
     boni:
-      - question: ". . . of <latin>glōria</latin>"
-        answer: "<latin>PUDOR, DĒDECUS, VĒRĒCUNDIA, RUBOR, FLĀGITIUM, PROBRUM</latin>"
-      - question: ". . . of <latin>odium</latin>"
-        answer: "<latin>AMOR, CĀRITĀS, STUDIUM, CUPĪDITĀS</latin>"
+      - question: "Give an antonym of <latin>glōria</latin>"
+        answer: "<latin>PUDOR / DĒDECUS / VĒRĒCUNDIA / RUBOR / FLĀGITIUM / PROBRUM</latin>"
+      - question: "Give an antonym of <latin>odium</latin>"
+        answer: "<latin>AMOR / CĀRITĀS / STUDIUM / CUPĪDITĀS</latin>"
   - tossup:
       question: "What was the Latin term for a charioteer?"
-      answer: "<latin>AURĪGA/AGITĀTOR</latin>"
+      answer: "<latin>AURĪGA / AGITĀTOR</latin>"
     boni:
       - question: "At a chariot race, what was a <latin>spatium</latin>?"
         answer: "A LAP"
       - question: "At a chariot race, what was a <latin>missus</latin>?"
-        answer: "A RACE /"
+        answer: "A RACE / 7 LAPS"
   - tossup:
       question: "Who was protected from his father’s cannibalism by noises made by the clashing of the spears and shields of the Corybantes?"
       answer: "ZEUS / JUPITER"
@@ -58,20 +58,22 @@ questions:
       - question: "With the life of what emperor did Suetonius conclude his <title><latin>Dē Vītā Caesarum</latin></title>?"
         answer: "DOMITIAN"
       - question: "Which of Suetonius’ works was a collection of biographies of writers subdivided according to their literary genres?"
-        answer: "<title><latin>DĒ VIRĪS ILLUSTRIBUS /</latin>ABOUT/ON FAMOUS MEN</title>"
+        answer: "<title><latin>DĒ VIRĪS ILLUSTRIBUS</latin> / ABOUT / ON FAMOUS MEN</title>"
   - tossup:
-      question: "When you are recognized by the spotter, perform the following commands: ī <latin>ad iānuam et bis pulsā</latin> A STUDENT SHOULD GO TO THE DOOR AND KNOCK / POUND IT TWICE . . . <latin>surgite et, ululantēs, iungite manūs.</latin> "
-      answer: "MORE THAN ONE STUDENT SHOULD STAND AND HOLD HANDS WHILE HOWLING"
+      question: "When you are recognized by the spotter, perform the following commands: <latin>ī ad iānuam et bis pulsā</latin>"
+      answer: "A STUDENT SHOULD GO TO THE DOOR AND KNOCK / POUND IT TWICE"
     boni:
+      - question: "<latin>surgite et, ululantēs, iungite manūs.</latin> "
+        answer: "MORE THAN ONE STUDENT SHOULD STAND AND HOLD HANDS WHILE HOWLING"
       - question: "<latin>Dīc mihi Anglicē cūr gallīna viam transierit</latin>"
         answer: "ONE STUDENT WILL SAY “TO GET TO THE OTHER SIDE” (accept any other non-standard chicken-joke like answer)"
   - tossup:
       question: "At public <latin>vēnātiōnēs</latin>, what emperor could be seen dressed as Hercules?"
       answer: "COMMODUS"
     boni:
-      - question: "Name one of the two chief conspirators of the unsuccessful assassination attempt on Commodus in A"
-        answer: "D."
-      - question: "or POMPEIANUS QUINTIANUS What city was renamed <latin>Colōnia Commodiāna</latin> by Commodus?"
+      - question: "Name one of the two chief conspirators of the unsuccessful assassination attempt on Commodus in AD 182."
+        answer: "LUCILLA (HIS SISTER) / POMPEIANUS QUINTIANUS"
+      - question: "What city was renamed <latin>Colōnia Commodiāna</latin> by Commodus?"
         answer: "ROME"
   - tossup:
       question: "What use of the ablative case can be found in the following sentence: <latin>pater iussit nōs vītā fruī</latin>?"
@@ -83,18 +85,18 @@ questions:
         answer: "MEANS / INSTRUMENT"
   - tossup:
       question: "Listen carefully to the following sentence, which I will read twice, then answer IN LATIN the question that follows: <latin>necesse est discipulīs in lūdō discere multa carmina scripta ā poētīs Rōmānīs quia magistrī semper prōfitentur, ut discipulī in exāmīnātiōne bene agant, carmina poētārum, praesertim Catullī, in memōriā tenenda esse. Quī multa carmina composuerant?</latin>"
-      answer: "<emphasis><latin>PO</latin>Ē<latin>TAE</latin></emphasis> <latin>RŌMĀNĪ</latin>"
+      answer: "<latin>POĒTAE (RŌMĀNĪ)</latin>"
     boni:
       - question: "<latin>Cūr necesse est discipulīs carmina discere?</latin> "
         answer: "<latin>UT BENE IN EXĀMĪNĀTIŌNE AGANT / BENE AGERE NECESSE EST</latin>"
       - question: "<latin>Quid discipulīs facere necesse est?</latin>"
-        answer: "CARMINA IN MEMŌRIĀ <latin>TENĒRE / CARMINA DISCERE</latin>"
+        answer: "<latin>CARMINA IN MEMŌRIĀ TENĒRE / CARMINA DISCERE</latin>"
   - tossup:
       question: "Who led the mob that killed Tiberius Gracchus?"
       answer: "SCIPIO NASICA"
     boni:
       - question: "In which temple had the senate held the meeting which led to this lynching?"
-        answer: "FIDES"
+        answer: "<latin>FIDES</latin>"
       - question: "Other than Tiberius himself, who were the two original members of his land commission?"
         answer: "GAIUS (SEMPRONIUS) GRACCHUS & CLAUDIUS PULCHER (TI.’ FATHER-IN-LAW)"
   - tossup:
@@ -104,11 +106,13 @@ questions:
       - question: "In what meter were most of Martial’s epigrams written?"
         answer: "ELEGIAC COUPLETS"
       - question: "Which of his works won Martial the appreciation of the emperor Titus?"
-        answer: "(<title><latin>LIBER</latin></title>) <title><latin>DĒ SPECTĀCULĪS / LIBER SPECTĀCULŌRUM</latin></title>"
+        answer: "<title><latin>(LIBER) DĒ SPECTĀCULĪS / LIBER SPECTĀCULŌRUM</latin></title>"
   - tossup:
-      question: "Who in the <title>Aeneid</title> speaks these lines, which I will read as prose: <latin>“Iūnōnis gravis īra neque exsaturābile pectus cōgunt mē, Neptūne, precēs dēscendere in omnīs”</latin> VENUS Who in the <title>Aeneid</title> speaks these lines: <latin>“nāte, mihi vītā quondam,dum vīta manēbat, cāre magis, nāte, Īliacīs exercite fātīs, imperiō Iovis hūc veniō, quī classibus ignem dēpulit, et caelō tandem miserātus ab altō est.”</latin>"
-      answer: "ANCHISES"
+      question: "Who in the <title>Aeneid</title> speaks these lines, which I will read as prose: <latin>“Iūnōnis gravis īra neque exsaturābile pectus cōgunt mē, Neptūne, precēs dēscendere in omnīs”</latin>"
+      answer: "VENUS"
     boni:
+      - question: "Who in the <title>Aeneid</title> speaks these lines: <latin>“nāte, mihi vītā quondam,dum vīta manēbat, cāre magis, nāte, Īliacīs exercite fātīs, imperiō Iovis hūc veniō, quī classibus ignem dēpulit, et caelō tandem miserātus ab altō est.”</latin>"
+        answer: "ANCHISES"
       - question: "Whom was Anchises addressing in the previous quote?"
         answer: "AENEAS"
   - tossup:
@@ -120,9 +124,11 @@ questions:
       - question: "According to the Delphic oracle, for how long must Heracles serve Omphale in order for him to be completely purified?"
         answer: "THREE YEARS / ONE YEAR"
   - tossup:
-      question: "Which of the following, if any, is NOT derived from <latin>cernō</latin>? certain, crime, decree, cereal, secret CEREAL What derivative of <latin>cernō</latin> means \"to see distinctly\"?"
-      answer: "DISCERN"
+      question: "Which of the following, if any, is NOT derived from <latin>cernō</latin>? certain, crime, decree, cereal, secret"
+      answer: "CEREAL"
     boni:
+      - question: "What derivative of <latin>cernō</latin> means \"to see distinctly\"?"
+        answer: "DISCERN"
       - question: "What derivative of <latin>cernō</latin> means \"a person hired to keep records\"?"
         answer: "SECRETARY"
   - tossup:
@@ -143,7 +149,7 @@ questions:
         answer: "<title>A FUNNY THING HAPPENED ON THE WAY TO THE FORUM</title>"
   - tossup:
       question: "Who, in an attempt to escape the stings of the constellation Scorpio, dropped his reins and lost control of his father’s chariot?"
-      answer: "PHAETHON"
+      answer: "PHAËTHON"
     boni:
       - question: "According to Ovid’s <title>Metamorphoses</title>, what country in Africa got its deserts because of Phaëthon’s reckless driving?"
         answer: "LIBYA"

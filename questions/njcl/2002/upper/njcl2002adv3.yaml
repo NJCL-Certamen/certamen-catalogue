@@ -16,12 +16,12 @@ questions:
       answer: "WHEN / SINCE THE ROMAN SOLDIERS HAD SEEN THE ENEMY THEY IMMEDIATELY MADE AN ATTACK / ATTACKED"
     boni:
       - question: "Translate into English: <latin>cum hostēs victī essent, Rōmānī tamen per silvās cautē progrediēbantur</latin>"
-        answer: "ALTHOUGH THE ENEMY/ENEMIES HAD BEEN DEFEATED, NEVERTHELESS THE ROMANS WERE PROCEEDING/PROCEEDED CAUTIOUSLY"
+        answer: "ALTHOUGH THE ENEMY / ENEMIES HAD BEEN DEFEATED, NEVERTHELESS THE ROMANS WERE PROCEEDING / PROCEEDED CAUTIOUSLY"
       - question: "Translate into English: <latin>laetissimus eram cum audīvī cōnsulem tē factum esse</latin>"
-        answer: "I WAS VERY HAPPY WHEN/AFTER I HEARD THAT YOU HAD BECOME / BEEN MADE CONSUL"
+        answer: "I WAS VERY HAPPY WHEN / AFTER I HEARD THAT YOU HAD BECOME / BEEN MADE CONSUL"
   - tossup:
       question: "You are standing in the <latin>Forum Rōmānum</latin> in AD 350. Name the three major basilicas you can see from that point"
-      answer: "BASILICA JULIA, BASILICA AEMILIA, BASILICA OF MAXENTIUS / CONSTANTINE / <latin>BASILICA NOVA</latin>"
+      answer: "BASILICA JULIA, BASILICA AEMILIA, BASILICA OF MAXENTIUS / CONSTANTINE / BASILICA NOVA"
     boni:
       - question: "Directly behind which temple would you see the <latin>Rēgia</latin>?"
         answer: "TEMPLE OF DIVINE JULIUS / TEMPLE OF CAESAR"
@@ -58,30 +58,30 @@ questions:
       - question: "After what victory by Caesar in 46 BC did Cato the Younger commit suicide?"
         answer: "THAPSUS"
       - question: "Who led the Pompeians against Caesar at Thapsus?"
-        answer: "METELLUS SCIPIO"
+        answer: "METELLUS (PIUS) SCIPIO"
   - tossup:
       question: "What author reached levels of psychological analysis never reached before when he professed his distress over sin in his <title>Confessions</title>?"
       answer: "(SAINT) AUGUSTINE"
     boni:
       - question: "In which of his works does Augustine discuss the errors of paganism and the existence of an earthly city and a heavenly city?"
-        answer: "<title><latin>DĒ CĪVITĀTE DE</latin></title>Ī <title>/ (ON / ABOUT) THE CITY OF GOD</title>"
+        answer: "<title><latin>DĒ CĪVITĀTE DEĪ</latin> / (ON / ABOUT) THE CITY OF GOD</title>"
       - question: "In what city in Roman Africa did Augustine serve as bishop?"
         answer: "HIPPO"
   - tossup:
       question: "Give an antonym of <latin>minuō</latin>"
-      answer: "<latin>AUGEŌ, MULTIPLICŌ, AMPLIFICŌ, AMPLIŌ, EXTENDŌ, CRĒSCŌ</latin>"
+      answer: "<latin>AUGEŌ / MULTIPLICŌ / AMPLIFICŌ / AMPLIŌ / EXTENDŌ / CRĒSCŌ</latin>"
     boni:
-      - question: "of <latin>imperō</latin>"
-        answer: "<latin>PĀREŌ, OBOEDIŌ, OBTEMPERŌ, AUSCULTŌ</latin>"
-      - question: "of <latin>āmittō</latin>"
-        answer: "<latin>INVENIŌ, REPERIŌ, NANCĪSCOR</latin>; (RE- CON- Ē-AD- PRŌ-)<latin>VOCŌ, CITŌ, APPELLŌ</latin>"
+      - question: "Give an antonym of <latin>imperō</latin>"
+        answer: "<latin>PĀREŌ / OBOEDIŌ / OBTEMPERŌ / AUSCULTŌ</latin>"
+      - question: "Give an antonym of <latin>āmittō</latin>"
+        answer: "<latin>INVENIŌ / REPERIŌ / NANCĪSCOR / (RE-/CON-/Ē-/AD-/PRŌ-)VOCŌ / CITŌ / APPELLŌ</latin>"
   - tossup:
       question: "What Latin phrase is being used when a potential employer asks for your <latin>c.v.</latin>?"
       answer: "<latin>CURRICULUM VĪTAE</latin>"
     boni:
-      - question: "<latin>A c.v.</latin> to employers who do not know their Latin is called a resume. What Latin verb is the root of resume?"
+      - question: "A <latin>c.v.</latin> to employers who do not know their Latin is called a resume. What Latin verb is the root of resume?"
         answer: "<latin>SUMŌ, SUMERE</latin>"
-      - question: "What is the Latin phrase for your daily allowance for travel in your new job ?"
+      - question: "What is the Latin phrase for your daily allowance for travel in your new job?"
         answer: "<latin>PER DIEM</latin>"
   - tossup:
       question: "Give the syncopated form of “<latin>amāverō.</latin>”"
@@ -95,9 +95,9 @@ questions:
       question: "Give the Latin noun at the ultimate root of \"defy.”"
       answer: "<latin>FIDĒS</latin>"
     boni:
-      - question: ". . . of \"suffocate.\""
+      - question: "Give the Latin noun at the ultimate root of \"suffocate.\""
         answer: "<latin>FAUCES</latin>"
-      - question: ". . . of \"fuel.\""
+      - question: "Give the Latin noun at the ultimate root of \"fuel.\""
         answer: "<latin>FOCUS</latin>"
   - tossup:
       question: "Why did Priam venture to Achilles’ tent in Book XXIV of the <title>Iliad</title>?"
@@ -113,7 +113,7 @@ questions:
     boni:
       - question: "To what future emperor did Pliny the Elder dedicate his <title><latin>Historia Natūrālis</latin></title>?"
         answer: "TITUS"
-      - question: "What later historian modeled his work on Germany on Pliny the Elder’s <title><latin>Bellae</latin></title>  <title><latin>Germāniae</latin></title>?"
+      - question: "What later historian modeled his work on Germany on Pliny the Elder’s <title><latin>Bella Germāniae</latin></title>?"
         answer: "TACITUS"
   - tossup:
       question: "Who am I? I was a senator who succeeded an assassinated emperor. I gave the order to execute Petronius Secundus, a praetorian who conspired to kill my successor. I adopted my co-regent and successor in AD 97. I died in AD 98"
@@ -123,22 +123,23 @@ questions:
         answer: "(THE ORDER IS NOT SPECIFICALLY ASKED FOR HERE) C (TRAJAN) AND B (HADRIAN)"
       - question: "Arrange the letters of these emperors in chronological order, earliest to latest"
         answer: "C (TRAJAN), B (HADRIAN), A (M. AURELIUS) AND D (CARACALLA)"
-  - tossup:
-      question: "Who am I? I was a senator who succeeded an assassinated emperor. I gave the order to execute Petronius Secundus, a praetorian who conspired to kill my successor. I adopted my co-regent and successor in AD 97. I died in AD 98"
-      answer: "(M. COCCEIUS) NERVA"
-    boni:
-      - question: "Name the next two emperors and the years of their reigns"
-        answer: "TRAJAN (AD 98-117) HADRIAN (AD 117 - 138)"
-      - question: "Name the next two emperors and the years of their reigns"
-        answer: "ANTONINUS PIUS (138 - 161) MARCUS AURELIUS (161 - 180)"
+    alternate:
+      tossup:
+        question: "Who am I? I was a senator who succeeded an assassinated emperor. I gave the order to execute Petronius Secundus, a praetorian who conspired to kill my successor. I adopted my co-regent and successor in AD 97. I died in AD 98"
+        answer: "(M. COCCEIUS) NERVA"
+      boni:
+        - question: "Name the next two emperors and the years of their reigns"
+          answer: "TRAJAN (AD 98-117) HADRIAN (AD 117 - 138)"
+        - question: "Name the next two emperors and the years of their reigns"
+          answer: "ANTONINUS PIUS (138 - 161) MARCUS AURELIUS (161 - 180)"
   - tossup:
       question: "Listen carefully to the following passage, which I will read twice, then answer IN LATIN the question that follows: <latin>Herculis templum est apud Agrigentōs nōn longē</latin> ā <latin>forō. Ibi est ex aere statua ipsīus Herculis quā numquam cīvēs vīdērunt pulchriōrem. Quādam nocte cum duo latrōnēs ad hoc templum vēnissent auferendae stātuae grātiā, stātua subitō magnum strepitum tollit tamquam vīva. Duo itaque fūgērunt, nescientēs callidissimum custōdem quī sē post stātuam cēlāvisset clāmōrem sustulisse. Ex quō statua facta est?</latin>"
-      answer: "(EX) AERE"
+      answer: "<latin>(EX) AERE</latin>"
     boni:
-      - question: "Cūr latrōnēs ad templum vēnerant?"
-        answer: "UT STĀTUM AUFERRENT/ AUFERENDAE STĀTUAE GRĀTIĀ <latin>(CAUSĀ)</latin>"
+      - question: "<latin>Cūr latrōnēs ad templum vēnerant?</latin>"
+        answer: "<latin>UT STĀTUM AUFERRENT/ AUFERENDAE STĀTUAE GRĀTIĀ (CAUSĀ)</latin>"
       - question: "<latin>Quid latrōnēs terruit?</latin>"
-        answer: "(MAGNUM) STREPITUM STATUA CLĀMĀBAT / CLĀMĀVIT / CLĀMŌREM / VŌCEM STATUAE"
+        answer: "<latin>(MAGNUM) STREPITUM STATUA CLĀMĀBAT / CLĀMĀVIT / CLĀMŌREM / VŌCEM STATUAE</latin>"
   - tossup:
       question: "Who in mythology, born immortal and with white hair, eventually had only one eye and one tooth remaining among them?"
       answer: "GRAEAE / GRAY SISTERS / DEINO, ENYO, PE(M)PHREDO"
@@ -149,12 +150,12 @@ questions:
         answer: "THE LOCATION OF THE NYMPHS WHO WOULD PROVIDE HIM WITH WEAPONS (NECESSARY FOR KILLING MEDUSA)/ THE LOCATION OF THE GORGONS"
   - tossup:
       question: "<latin>Respondē Latīnē: Quot sunt ter vīgintī?</latin>"
-      answer: "SEXĀGINTĀ"
+      answer: "<latin>SEXĀGINTĀ</latin>"
     boni:
-      - question: "<latin>. . . Quot sunt bis centum?</latin>"
-        answer: "<latin>DŪCENTĪ / -AE / -A</latin>"
-      - question: ". . . Quot sunt quater mille passūs?"
-        answer: "QUATTUOR MĪLIA PASSUUM"
+      - question: "<latin>Respondē Latīnē: Quot sunt bis centum?</latin>"
+        answer: "<latin>DŪCENTĪ/-AE/-A</latin>"
+      - question: "<latin>Respondē Latīnē: Quot sunt quater mille passūs?</latin>"
+        answer: "<latin>QUATTUOR MĪLIA PASSUUM</latin>"
   - tossup:
       question: "What Roman poet, because of his involvement in the battle at Philippi, had his family farm confiscated by the members of the 2nd Triumvirate?"
       answer: "Q. HORATIUS FLACCUS / HORACE"
@@ -164,7 +165,7 @@ questions:
       - question: "What present did Maecenas give to Horace, giving him financial peace of mind and a place of refuge from the business and inconveniences of Roman life?"
         answer: "A FARM IN THE SABINE TERRITORY"
   - tossup:
-      question: "Of <latin>pānis silīgneus, pānis castrēnsis, pānis sordidus,</latin> and <latin>pānis rūsticus</latin>, which is made   of pure wheat flour?"
+      question: "Of <latin>pānis silīgneus, pānis castrēnsis, pānis sordidus,</latin> and <latin>pānis rūsticus</latin>, which is made of pure wheat flour?"
       answer: "<latin>PĀNIS SILĪGNEUS</latin>"
     boni:
       - question: "One of the factors contributing to the quality of a bread are the settings of a mill. What is the Latin term for the mill used to grind flour?"

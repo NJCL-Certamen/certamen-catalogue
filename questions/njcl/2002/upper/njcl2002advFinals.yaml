@@ -5,12 +5,12 @@ round: "Finals"
 questions:
   - tossup:
       question: "Which two works of Tacitus were often published in a combined edition, narrating Roman history from the death of Augustus to the death of Domitian?"
-      answer: "<title>ANNALS / <latin>ANNĀLĒS / AB EXCESSŪ DĪVĪ AUGUST</latin></title>Ī <emphasis>&</emphasis> <title>HISTORIES / <latin>HISTORIAE</latin></title>"
+      answer: "<title>ANNALS / <latin>ANNĀLĒS / AB EXCESSŪ DĪVĪ AUGUSTĪ</latin></title> <emphasis>&</emphasis> <title>HISTORIES / <latin>HISTORIAE</latin></title>"
     boni:
       - question: "In which of his early works does Tacitus discuss the causes of the decline of oratory?"
-        answer: "<title><latin>DIALOGUS D</latin></title>Ē Ō<title><latin>RĀTŌRIBUS</latin></title>"
+        answer: "<title><latin>DIALOGUS DĒ ŌRĀTŌRIBUS</latin></title>"
       - question: "What two works did Tacitus publish in AD 98?"
-        answer: "<title><latin>GERMĀNIA</latin></title> (<title><latin>D</latin></title>Ē Ō<title><latin>RĪGINE ET SITŪ GERMĀNŌRUM</latin></title>) & <title>AGRICOLA</title> (<title><latin>DĒ VĪTĀ IŪLIĪ AGRICOLAE</latin></title>)"
+        answer: "<title><latin>GERMĀNIA / DĒ ŌRĪGINE ET SITŪ GERMĀNŌRUM</latin></title> & <title>AGRICOLA / <latin>DĒ VĪTĀ IŪLIĪ AGRICOLAE</latin></title>"
   - tossup:
       question: "What Greek goddess was the equivalent of the Roman goddess Fortuna?"
       answer: "TYCHE"
@@ -26,7 +26,7 @@ questions:
       - question: "Who wrote this speech for the young Nero?"
         answer: "SENECA (THE YOUNGER)"
       - question: "What event in AD 59 marked the end of the so-called <latin>Quīnquennium Nerōnis?</latin> "
-        answer: "THE DEATH/MURDER OF AGRIPPINA THE YOUNGER"
+        answer: "THE DEATH / MURDER OF AGRIPPINA THE YOUNGER"
   - tossup:
       question: "What grammatical term is used for nouns such as <latin>lepus</latin> and <latin>vulpēs</latin> where the words have a grammatical gender independent of sex, thus <latin>lepus</latin> is always masculine and <latin>vulpēs</latin> is always feminine?"
       answer: "EPICENE"
@@ -36,18 +36,12 @@ questions:
       - question: "What word should you add to <latin>pāvō</latin> to stress that it is a male?"
         answer: "<latin>MĀS / MASCULUS</latin>"
   - tossup:
-      question: "Who, in an attempt to secure the <latin>pax deōrum,</latin> commanded all Christians to renounce their faith and worship only pagan gods in A"
-      answer: "D."
+      question: "Who, in an attempt to secure the <latin>pax deōrum,</latin> commanded all Christians to renounce their faith and worship only pagan gods in AD 250?"
+      answer: "DECIUS"
     boni:
-      - question: "250?"
-        answer: "DECIUS"
-      - question: "Which emperor made a deathbed repentance for his persecution of the Christians from A"
-        answer: "D."
-      - question: "303-311, and granted them legal recognition?"
+      - question: "Which emperor made a deathbed repentance for his persecution of the Christians from AD 303-311, and granted them legal recognition?"
         answer: "GALERIUS"
-      - question: "Whom did Constantine order to cease the persecution of the Christians in the eastern portion of the empire in A"
-        answer: "D."
-      - question: "313?"
+      - question: "Whom did Constantine order to cease the persecution of the Christians in the eastern portion of the empire in AD 313?"
         answer: "MAXIMINUS DAIA"
   - tossup:
       question: "According to Vergil’s <title>Aeneid</title>, what Titan was the ultimate source of the bloodline of King Latinus?"
@@ -67,42 +61,43 @@ questions:
         answer: "NEOTERICS"
   - tossup:
       question: "What Latin expression is the equivalent of “you can’t get blood from a stone?”"
-      answer: "<latin>AB ASINŌ LĀNAM/EX NIHILŌ NIHIL FIT/DĒ NIHILŌ NIHIL</latin>"
+      answer: "<latin>AB ASINŌ LĀNAM // EX NIHILŌ NIHIL FIT // DĒ NIHILŌ NIHIL</latin>"
     boni:
       - question: "What is the literal meaning of <latin>ab asinō lānam</latin>?"
-        answer: "WOOL FROM AN ASS/DONKEY"
+        answer: "WOOL FROM AN ASS / DONKEY"
       - question: "What Latin expression is the equivalent of “to take a bull by the horns?”"
         answer: "<latin>TENĒRE LUPUM AURIBUS</latin> (TO HOLD A WOLF BY THE EARS)"
   - tossup:
       question: "Of the words <latin>candēlābrum, gemma, plaustrum, flagellum</latin> and <latin>portus</latin>, which does the following Latin sentence describe: <latin>Est rēs quae ōleum continet ad illūminanda cubicula</latin>"
-      answer: "CANDĒLĀBRUM"
+      answer: "<latin>CANDĒLĀBRUM</latin>"
     boni:
-      - question: ". . . <latin>Praesertim apud rūsticōs, hoc est aptum magnīs oneribus ferendīs</latin>"
-        answer: "PLAUSTRUM"
-      - question: ". . . <latin>Ut dīcitur, “adamās est puellae amīcissimus.”</latin>"
-        answer: "GEMMA"
+      - question: "Of the words <latin>candēlābrum, gemma, plaustrum, flagellum</latin> and <latin>portus</latin>, which does the following Latin sentence describe: <latin>Praesertim apud rūsticōs, hoc est aptum magnīs oneribus ferendīs</latin>"
+        answer: "<latin>PLAUSTRUM</latin>"
+      - question: "Of the words <latin>candēlābrum, gemma, plaustrum, flagellum</latin> and <latin>portus</latin>, which does the following Latin sentence describe: <latin>Ut dīcitur, “adamās est puellae amīcissimus.”</latin>"
+        answer: "<latin>GEMMA</latin>"
   - tossup:
       question: "Listen carefully to the following passage about Camillus, which I will read twice, and answer IN LATIN the question that follows: <latin>Triumphus Camillī, captīs Veiīs, Rōmānīs displicēbat quod Camillus nimis superbiae praestāret. Nam scrīptum est Camillum accūsārī quod parem sē deīs facere vellet. Etiam scrīptum est Camillum suōs mīlitēs vexāre quia partem spoliōrum, quam Apollinī dēdicāret, iubēret reddī. Postrēmō scrīptum est Camillum furtī accūsārī quod pecūniās quāsdam , quae plēbī essent dōnandae, cēlāvisset. Quid dē sē putāvit Camillus?</latin>"
-      answer: "PAREM DEĪS ESSE"
+      answer: "<latin>PAREM DEĪS ESSE</latin>"
     boni:
-      - question: "Quā <latin>dē causā Camillus partem spoliōrum reddī iussit?</latin> "
+      - question: "<latin>Quā dē causā Camillus partem spoliōrum reddī iussit?</latin> "
         answer: "<latin>(QUOD) EAM APOLLINĪ DĒDICĀRET / DĒDICĀBAT / DĒDICĀRE VOLUIT</latin>"
-      - question: "Cūius dē <latin>pecūniīs Plēbis accūsātus est Camillus?</latin>"
-        answer: "FURTĪ"
+      - question: "<latin>Cūius dē pecūniīs Plēbis accūsātus est Camillus?</latin>"
+        answer: "<latin>FURTĪ</latin>"
   - tossup:
       question: "Examine this picture of a model of ancient Rome for 10 seconds. Which letter denotes the area where you would find a monument of the Roman victory over the Dacians?"
       answer: "D"
     boni:
       - question: "For five points each, identify any two of the three bridges labeled A, B and C. Include the letter with each of your answers"
-        answer: "A"
-  - tossup:
-      question: "In which area of ancient Rome was there a monument to the Roman victory over the Dacians?"
-      answer: "FORUM OF TRAJAN"
-    boni:
-      - question: "Which bridge over the Tiber is the oldest surviving bridge that is still in use?"
-        answer: "PONS FABRICIUS (PONTE FABRICIO)"
-      - question: "Which ancient bridge now exists only as a single arch and is called the Ponte Rotto?"
-        answer: "PONS AEMILIUS"
+        answer: "A - <latin>PONS FABRICIUS</latin>, B - <latin>PONS CESTIUS</latin>, C - <latin>PONS AEMILIUS</latin>"
+    alternate:
+      tossup:
+        question: "In which area of ancient Rome was there a monument to the Roman victory over the Dacians?"
+        answer: "FORUM OF TRAJAN"
+      boni:
+        - question: "Which bridge over the Tiber is the oldest surviving bridge that is still in use?"
+          answer: "<latin>PONS FABRICIUS</latin> (PONTE FABRICIO)"
+        - question: "Which ancient bridge now exists only as a single arch and is called the Ponte Rotto?"
+          answer: "<latin>PONS AEMILIUS</latin>"
   - tossup:
       question: "Give all the possible future active imperative forms for the verb <latin>emō</latin>"
       answer: "<latin>EMITŌ, EMITŌTE, EMUNTŌ</latin>"
@@ -159,12 +154,12 @@ questions:
         answer: "A (MARBLE) STATUE"
   - tossup:
       question: "What Roman general is said to have told his troops that Neptune had appeared to him in a dream and promised to help with the capture of Carthago Nova?"
-      answer: "(P. CORNELIUS) SCIPIO (THE FUTURE) AFRICANUS"
+      answer: "(P. CORNELIUS) SCIPIO (THE FUTURE) AFRICANUS (MAIOR)"
     boni:
       - question: "After what battle was Scipio acclaimed as <latin>imperātor</latin> by his troops, thus becoming the first general to receive this honor?"
-        answer: "BAECULA/BAILEN"
+        answer: "BAECULA / BAILEN"
       - question: "What two Carthaginian generals did Scipio defeat at Ilipa?"
-        answer: "MAGO AND HASDRUBAL, SON OF GISCO/N<emphasis>OT</emphasis> THE BROTHER OF HANNIBAL"
+        answer: "MAGO AND HASDRUBAL, SON OF GISCO (<emphasis>NOT</emphasis> THE BROTHER OF HANNIBAL"
   - tossup:
       question: "Translate the following sentence into Latin: If you should sing sweetly, we would listen"
       answer: "<latin>SĪ SUĀVITER CANTĒS / CANTĒTIS, AUDIĀMUS</latin>"

@@ -1,165 +1,165 @@
-tournament: "NJCL Certamen"
+tournament: 'NJCL Certamen'
 year: 2003
-division: "Novice"
-round: "Round 2"
+division: 'Novice'
+round: 'Round 2'
 questions:
   - tossup:
-      question: "With whom do we associate the battles of Ilerda, Munda, Thapsus, Zela, and Pharsalus?"
-      answer: "JULIUS CAESAR"
+      question: 'With whom do we associate the battles of Ilerda, Munda, Thapsus, Zela, and Pharsalus?'
+      answer: '(C.) JULIUS CAESAR'
     boni:
-      - question: "Which of those battles occurred LAST?"
-        answer: "MUNDA"
-      - question: "At which of those battles was the leader of the enemy NOT a Roman?"
-        answer: "ZELA"
+      - question: 'Which of those battles occurred LAST?'
+        answer: 'MUNDA'
+      - question: 'At which of those battles was the leader of the enemy NOT a Roman?'
+        answer: 'ZELA'
   - tossup:
-      question: "What use of the ablative case is illustrated in the following sentence: <latin>Magnā difficultāte dormīvī</latin>"
-      answer: "MANNER"
+      question: 'What use of the ablative case is illustrated in the following sentence: <latin>Magnā difficultāte dormīvī</latin>'
+      answer: 'MANNER'
     boni:
-      - question: "... in this sentence: <latin>Mercurius pedibus celer est</latin>"
-        answer: "RESPECT, SPECIFICATION"
-      - question: "Using an ablative, say in Latin \"One of the boys.\""
-        answer: "<latin>ŪNUS Ē/EX PUERĪS</latin>"
+      - question: 'What use of the ablative case is illustrated in this sentence: <latin>Mercurius pedibus celer est</latin>'
+        answer: 'RESPECT, SPECIFICATION'
+      - question: 'Using an ablative, say in Latin "One of the boys."'
+        answer: '<latin>ŪNUS Ē/EX PUERĪS</latin>'
   - tossup:
       question: "What name was given to Diocletian's rule of the Roman Empire by two Augustuses and two Caesars?"
-      answer: "TETRARCHY"
+      answer: 'TETRARCHY'
     boni:
-      - question: "When the emperor Diocletian abdicated his power in AD 305, what two men, the sons of Maximian and Constantius, ended up contesting for supreme power until AD 312?"
-        answer: "CONSTANTINE AND MAXENTIUS"
-      - question: "Constantine and Maxentius fought it out at Saxa Rubra. By what other name is that battle known?"
-        answer: "THE BATTLE OF THE MULVIAN / MILVIAN BRIDGE"
+      - question: 'When the emperor Diocletian abdicated his power in AD 305, what two men, the sons of Maximian and Constantius, ended up contesting for supreme power until AD 312?'
+        answer: 'CONSTANTINE AND MAXENTIUS'
+      - question: 'Constantine and Maxentius fought it out at Saxa Rubra. By what other name is that battle known?'
+        answer: 'THE BATTLE OF THE MULVIAN / MILVIAN BRIDGE'
   - tossup:
-      question: "Which of the following Latin nouns, if any, does not belong because of gender: <latin>domus, patrōnus, aquaeductus, pānis</latin>?"
-      answer: "<latin>DOMUS</latin>"
+      question: 'Which of the following Latin nouns, if any, does not belong because of gender: <latin>domus, patrōnus, aquaeductus, pānis</latin>?'
+      answer: '<latin>DOMUS</latin>'
     boni:
-      - question: ". . . <latin>epistula, lectīca, mappa, aurīga</latin>?"
-        answer: "<latin>AURĪGA</latin>"
-      - question: ". . . <latin>mōns, mōlēs, hospes, custōs</latin>?"
-        answer: "<latin>MŌLĒS</latin>"
+      - question: 'Which of the following Latin nouns, if any, does not belong because of gender: <latin>epistula, lectīca, mappa, aurīga</latin>?'
+        answer: '<latin>AURĪGA</latin>'
+      - question: 'Which of the following Latin nouns, if any, does not belong because of gender: <latin>mōns, mōlēs, hospes, custōs</latin>?'
+        answer: '<latin>MŌLĒS</latin>'
   - tossup:
-      question: "Listen carefully to the following passage, which I will read twice; then answer in LATIN the question about it: <latin>Spartānī, Graecī antīquī, vītam patriae et cīvitātī dēdicābant. In scholīs Spartānōrum magistrī docēbant puerōs sapientiam et fortitūdinem per disciplīnam. Mīlitēs fortissimī factī sunt. Quōs magistrī Spartānī sapientiam et fortitūdinem docēbant?</latin>"
-      answer: "<latin>DISCIPULŌS / PUERŌS / FĪLIŌS</latin>"
+      question: 'Listen carefully to the following passage, which I will read twice; then answer in LATIN the question about it: <latin>Spartānī, Graecī antīquī, vītam patriae et cīvitātī dēdicābant. In scholīs Spartānōrum magistrī docēbant puerōs sapientiam et fortitūdinem per disciplīnam. Mīlitēs fortissimī factī sunt. Quōs magistrī Spartānī sapientiam et fortitūdinem docēbant?</latin>'
+      answer: '<latin>DISCIPULŌS / PUERŌS / FĪLIŌS</latin>'
     boni:
-      - question: "<latin>Quibus Spartānī vītam suam dēdicābant?</latin>"
-        answer: "PATRIAE ET CĪVITĀTĪ"
-      - question: "<latin>Quālēs mīlitēs factī sunt Spartānī per disciplīnam?</latin>"
-        answer: "FORTISSIMĪ"
+      - question: '<latin>Quibus Spartānī vītam suam dēdicābant?</latin>'
+        answer: '<latin>PATRIAE ET CĪVITĀTĪ</latin>'
+      - question: '<latin>Quālēs mīlitēs factī sunt Spartānī per disciplīnam?</latin>'
+        answer: '<latin>FORTISSIMĪ</latin>'
   - tossup:
-      question: "You are waiting for a triumphal procession on a street in ancient Rome, and a fellow asks you \"<latin>Quota hōra est?</latin>\" What does he want to know?"
-      answer: "WHAT <emphasis>TIME</emphasis> IS IT?"
+      question: 'You are waiting for a triumphal procession on a street in ancient Rome, and a fellow asks you "<latin>Quota hōra est?</latin>" What does he want to know?'
+      answer: 'WHAT <emphasis>TIME</emphasis> IS IT?'
     boni:
-      - question: "This person then asks \"<latin>Quandō imperātor veniet?\"</latin> What does he want to know?"
-        answer: "<emphasis>WHEN</emphasis> THE GENERAL / <emphasis>EMPEROR</emphasis> WILL <emphasis>COME / COMES</emphasis>"
-      - question: "Your reply to the question is “<latin>trīgintā minūtīs</latin>.\" When will the general be arriving?"
-        answer: "IN / WITHIN THIRTY MINUTES"
+      - question: 'This person then asks "<latin>Quandō imperātor veniet?"</latin> What does he want to know?'
+        answer: 'WHEN THE GENERAL / EMPEROR WILL COME / COMES'
+      - question: 'Your reply to the question is “<latin>trīgintā minūtīs</latin>." When will the general be arriving?'
+        answer: 'IN / WITHIN THIRTY MINUTES'
   - tossup:
-      question: "Who sacrificed a white bull to Poseidon, the Tamer of Horses, so that he could tame Pegasus?"
-      answer: "BELLEROPHON(TES) / HIPPONOÜS"
+      question: 'Who sacrificed a white bull to Poseidon, the Tamer of Horses, so that he could tame Pegasus?'
+      answer: 'BELLEROPHON(TES) / HIPPONOÜS'
     boni:
-      - question: "Who had instructed Bellerophon to do this?"
-        answer: "ATHENA (VIA A DREAM)"
-      - question: "What did Athena give Bellerophon to help his quest to tame Pegasus?"
-        answer: "SHE GAVE HIM A <emphasis>GOLDEN</emphasis> BRIDLE"
+      - question: 'Who had instructed Bellerophon to do this?'
+        answer: 'ATHENA (VIA A DREAM)'
+      - question: 'What did Athena give Bellerophon to help his quest to tame Pegasus?'
+        answer: 'SHE GAVE HIM A <emphasis>GOLDEN</emphasis> BRIDLE'
   - tossup:
-      question: "Corynetes, Sinis, Procrustes, and the Minotaur were all killed by what Athenian prince?"
-      answer: "THESEUS"
+      question: 'Corynetes, Sinis, Procrustes, and the Minotaur were all killed by what Athenian prince?'
+      answer: 'THESEUS'
     boni:
-      - question: "Name one of the scoundrels whom Theseus killed in picture “A”"
-        answer: "SC(E)IRON / CERCYON"
-      - question: "Name one of the adversaries whom Theseus killed in picture “B”"
-        answer: "PHAEA / SINIS (PITYOCAMPTES) / CROMMYONIAN SOW"
+      - question: 'Name one of the scoundrels whom Theseus killed in picture “A”'
+        answer: 'SC(E)IRON / CERCYON'
+      - question: 'Name one of the adversaries whom Theseus killed in picture “B”'
+        answer: 'PHAEA / SINIS (PITYOCAMPTES) / CROMMYONIAN SOW'
   - tossup:
-      question: "What Latin phrase is commonly used in English to mean \"and elsewhere\"?"
-      answer: "<latin>ET ALIBĪ</latin>"
+      question: 'What Latin phrase is commonly used in English to mean "and elsewhere"?'
+      answer: '<latin>ET ALIBĪ</latin>'
     boni:
-      - question: "\"With God willing\"?"
-        answer: "<latin>DEŌ VOLENTE</latin>"
-      - question: "... \"from the beginning\"?"
-        answer: "<latin>AB OVŌ /</latin> Ā <latin>PRĪNCIPIŌ / AB INITIŌ</latin> / Ā <latin>PRĪMŌ</latin>"
+      - question: 'What Latin phrase is commonly used in English to mean "With God willing"?'
+        answer: '<latin>DEŌ VOLENTE</latin>'
+      - question: 'What Latin phrase is commonly used in English to mean "from the beginning"?'
+        answer: '<latin>AB OVŌ / Ā PRĪNCIPIŌ / AB INITIŌ / Ā PRĪMŌ</latin>'
   - tossup:
-      question: "All Roman girls except Vestal Virgins were said to be <latin>in manū</latin> to some man in their family. What do we mean by the term <latin>in manū</latin>?"
-      answer: "UNDER THE CONTROL OF"
+      question: 'All Roman girls except Vestal Virgins were said to be <latin>in manū</latin> to some man in their family. What do we mean by the term <latin>in manū</latin>?'
+      answer: 'UNDER THE CONTROL OF'
     boni:
-      - question: "Augustus exempted women from <latin>manus</latin> after they had borne how many children?"
-        answer: "THREE"
+      - question: 'Augustus exempted women from <latin>manus</latin> after they had borne how many children?'
+        answer: 'THREE'
       - question: "The first of March was the Roman Mother's Day. What did the Romans call this festival?"
-        answer: "<latin>MATRONALIA</latin>"
+        answer: '<latin>MATRONALIA</latin>'
   - tossup:
-      question: "What crippled old man was the father of Aeneas?"
-      answer: "ANCHISES"
+      question: 'What crippled old man was the father of Aeneas?'
+      answer: 'ANCHISES'
     boni:
-      - question: "Who was Aeneas’ first wife and mother of Ascanius?"
-        answer: "CREUSA"
-      - question: "Who was Aeneas’ last wife?"
-        answer: "LAVINIA"
+      - question: 'Who was Aeneas’ first wife and mother of Ascanius?'
+        answer: 'CREUSA'
+      - question: 'Who was Aeneas’ last wife?'
+        answer: 'LAVINIA'
   - tossup:
-      question: "Give the Latin verb and its meaning from which \"closure\" is derived"
-      answer: "<latin>CLAUDŌ, CLAUDERE</latin> - CLOSE"
+      question: 'Give the Latin verb and its meaning from which "closure" is derived'
+      answer: '<latin>CLAUDŌ, CLAUDERE</latin> - CLOSE'
     boni:
-      - question: "... from which \"pleasure\" is derived"
-        answer: "<latin>PLACEŌ/PLACĒRE</latin> - PLEASE, BE AGREEABLE TO"
-      - question: "... from which \"culture\" is derived"
-        answer: "<latin>COLŌ, COLERE</latin> - TEND, TILL, WORSHIP, FOSTER"
+      - question: 'Give the Latin verb and its meaning from which "pleasure" is derived'
+        answer: '<latin>PLACEŌ/PLACĒRE</latin> - PLEASE, BE AGREEABLE TO'
+      - question: 'Give the Latin verb and its meaning from which "culture" is derived'
+        answer: '<latin>COLŌ, COLERE</latin> - TEND, TILL, WORSHIP, FOSTER'
   - tossup:
-      question: "Which Roman general, while watching the destruction of Carthage, quoted the lines from the Iliad in which Hector bemoans the fall of Troy?"
-      answer: "(P. CORNELIUS) SCIPIO AEMILIANUS / SCIPIO AFRICANUS (MINOR)"
+      question: 'Which Roman general, while watching the destruction of Carthage, quoted the lines from the Iliad in which Hector bemoans the fall of Troy?'
+      answer: '(P. CORNELIUS) SCIPIO AEMILIANUS / SCIPIO AFRICANUS MINOR'
     boni:
-      - question: "What city in Spain did Scipio destroy in 133 BC?"
-        answer: "NUMANTIA"
-      - question: "Name Scipio’s nephew who was killed about this same time as a result of his reform efforts?"
-        answer: "TIBERIUS GRACCHUS"
+      - question: 'What city in Spain did Scipio destroy in 133 BC?'
+        answer: 'NUMANTIA'
+      - question: 'Name Scipio’s nephew who was killed about this same time as a result of his reform efforts?'
+        answer: 'TIBERIUS GRACCHUS'
   - tossup:
-      question: "What form of the pronoun <latin>hic</latin> agrees with the noun <latin>cīvitātis</latin>?"
-      answer: "<latin>HUIUS</latin>"
+      question: 'What form of the pronoun <latin>hic</latin> agrees with the noun <latin>cīvitātis</latin>?'
+      answer: '<latin>HUIUS</latin>'
     boni:
-      - question: "... with the noun <latin>arma</latin>?"
-        answer: "<latin>HAEC</latin>"
-      - question: "... with the noun <latin>flūmen</latin>?"
-        answer: "<latin>HOC</latin>"
+      - question: 'What form of the pronoun <latin>hic</latin> agrees with the noun <latin>arma</latin>?'
+        answer: '<latin>HAEC</latin>'
+      - question: 'What form of the pronoun <latin>hic</latin> agrees with the noun <latin>flūmen</latin>?'
+        answer: '<latin>HOC</latin>'
   - tossup:
-      question: "Who got sick and tired of his music lessons and cracked open the head of his music teacher?"
-      answer: "HERACLES / HERCULES"
+      question: 'Who got sick and tired of his music lessons and cracked open the head of his music teacher?'
+      answer: 'HERACLES / HERCULES'
     boni:
-      - question: "Who was this unfortunate music teacher?"
-        answer: "LINUS"
-      - question: "What brother of Linus was also musically inclined?"
-        answer: "ORPHEUS"
+      - question: 'Who was this unfortunate music teacher?'
+        answer: 'LINUS'
+      - question: 'What brother of Linus was also musically inclined?'
+        answer: 'ORPHEUS'
   - tossup:
-      question: "Translate the following sentence into English: <latin>Servōs quōs vēndis emere volō</latin>"
-      answer: "I WANT TO BUY THE SLAVES WHOM/ WHICH/ THAT YOU ARE SELLING"
+      question: 'Translate the following sentence into English: <latin>Servōs quōs vēndis emere volō</latin>'
+      answer: 'I WANT TO BUY THE SLAVES WHOM / WHICH / THAT YOU ARE SELLING'
     boni:
-      - question: "<latin>Vīsne eōs mihi vēndere</latin>?"
-        answer: "DO YOU WANT TO SELL THEM TO ME?"
-      - question: "<latin>Quot servōs māvīs habēre?</latin>"
-        answer: "HOW MANY SLAVES DO YOU PREFER TO HAVE"
+      - question: 'Translate the following sentence into English: <latin>Vīsne eōs mihi vēndere</latin>?'
+        answer: 'DO YOU WANT TO SELL THEM TO ME?'
+      - question: 'Translate the following sentence into English: <latin>Quot servōs māvīs habēre?</latin>'
+        answer: 'HOW MANY SLAVES DO YOU PREFER TO HAVE'
   - tossup:
-      question: "Change the verb <latin>faciēbātis</latin> to the singular"
-      answer: "<latin>FACIĒBĀS</latin>"
+      question: 'Change the verb <latin>faciēbātis</latin> to the singular'
+      answer: '<latin>FACIĒBĀS</latin>'
     boni:
-      - question: "Change <latin>faciēbās</latin> to the present tense"
-        answer: "<latin>FACIS</latin>"
-      - question: "Change <latin>facis</latin> to perfect tense"
-        answer: "<latin>FĒCISTĪ</latin>"
+      - question: 'Change <latin>faciēbās</latin> to the present tense'
+        answer: '<latin>FACIS</latin>'
+      - question: 'Change <latin>facis</latin> to perfect tense'
+        answer: '<latin>FĒCISTĪ</latin>'
   - tossup:
-      question: "Who wagged his tail and died a happy death after seeing the return of his master Odysseus?"
-      answer: "ARGOS / ARGUS"
+      question: 'Who wagged his tail and died a happy death after seeing the return of his master Odysseus?'
+      answer: 'ARGOS / ARGUS'
     boni:
-      - question: "Who was with Odysseus when this happened?"
-        answer: "EUMAEUS (SWINEHERD)"
-      - question: "How did Odysseus react to this?"
-        answer: "HE WEPT (SECRETLY)"
+      - question: 'Who was with Odysseus when this happened?'
+        answer: 'EUMAEUS (SWINEHERD)'
+      - question: 'How did Odysseus react to this?'
+        answer: 'HE WEPT (SECRETLY)'
   - tossup:
-      question: "Who first fought the Romans with elephants?"
-      answer: "PYRRHUS"
+      question: 'Who first fought the Romans with elephants?'
+      answer: 'PYRRHUS'
     boni:
-      - question: "Who was the first foreign general hired to lead an army against Rome?"
-        answer: "PYRRHUS"
-      - question: "Where was Pyrrhus king?"
-        answer: "EPIRUS"
+      - question: 'Who was the first foreign general hired to lead an army against Rome?'
+        answer: 'PYRRHUS'
+      - question: 'Where was Pyrrhus king?'
+        answer: 'EPIRUS'
   - tossup:
-      question: "What English adjective meaning “nimble” or “lively” derives from a Latin verb meaning “do”?"
-      answer: "AGILE"
+      question: 'What English adjective meaning “nimble” or “lively” derives from a Latin verb meaning “do”?'
+      answer: 'AGILE'
     boni:
-      - question: "What English noun meaning “a list of things to be done” derives from the future passive participle of a Latin verb meaning “do”?"
-        answer: "AGENDA"
-      - question: "What English noun meaning “an exact copy” is written exactly like a Latin imperative phrase meaning “Make similar!”"
-        answer: "FACSIMILE (not FAX since it is not spelled like the imperative)"
+      - question: 'What English noun meaning “a list of things to be done” derives from the future passive participle of a Latin verb meaning “do”?'
+        answer: 'AGENDA'
+      - question: 'What English noun meaning “an exact copy” is written exactly like a Latin imperative phrase meaning “Make similar!”'
+        answer: 'FACSIMILE (not FAX since it is not spelled like the imperative)'

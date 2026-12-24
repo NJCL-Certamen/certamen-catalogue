@@ -1,165 +1,165 @@
-tournament: "NJCL Certamen"
+tournament: 'NJCL Certamen'
 year: 2003
-division: "Novice"
-round: "Finals"
+division: 'Novice'
+round: 'Finals'
 questions:
   - tossup:
-      question: "What use of the dative case is illustrated in the following sentence: <latin>Nōmen tibi est Iūlius</latin>"
-      answer: "POSSESSION"
+      question: 'What use of the dative case is illustrated in the following sentence: <latin>Nōmen tibi est Iūlius</latin>'
+      answer: 'POSSESSION'
     boni:
-      - question: "<latin>Marius proeliō campum lātum ēlēgit</latin>"
-        answer: "PURPOSE"
-      - question: "<latin>Multa nōbīs discenda sunt</latin>"
-        answer: "AGENCY"
+      - question: 'What use of the dative case is illustrated in the following sentence: <latin>Marius proeliō campum lātum ēlēgit</latin>'
+        answer: 'PURPOSE'
+      - question: 'What use of the dative case is illustrated in the following sentence: <latin>Multa nōbīs discenda sunt</latin>'
+        answer: 'AGENT / AGENCY'
   - tossup:
-      question: "What emperor went through a quick succession of Praetorian Prefects according to the dictates of his mistress Marcia and renamed Rome \"Colonia Commodiana\"?"
-      answer: "(L. AELIUS AURELIUS) COMMODUS"
+      question: 'What emperor went through a quick succession of Praetorian Prefects according to the dictates of his mistress Marcia and renamed Rome "<latin>Colonia Commodiana</latin>"?'
+      answer: '(L. AELIUS AURELIUS) COMMODUS'
     boni:
-      - question: "Who unsuccessfully conspired to murder Commodus in AD 182?"
-        answer: "(HIS SISTER) LUCILLA"
-      - question: "Who succeeded in killing Commodus?"
-        answer: "A PROFESSIONAL ATHLETE/ NARCISSUS"
+      - question: 'Who unsuccessfully conspired to murder Commodus in AD 182?'
+        answer: '(HIS SISTER) LUCILLA'
+      - question: 'Who succeeded in killing Commodus?'
+        answer: 'A PROFESSIONAL ATHLETE / NARCISSUS'
   - tossup:
-      question: "Who compared the appearance of Odysseus to that of a ram when she identified the Greek chieftains from the walls of Troy?"
-      answer: "HELEN"
+      question: 'Who compared the appearance of Odysseus to that of a ram when she identified the Greek chieftains from the walls of Troy?'
+      answer: 'HELEN'
     boni:
-      - question: "For whose benefit did Helen identify the Greek chieftains?"
-        answer: "PRIAM / PODARCES"
-      - question: "Helen noted the visible absence of her brothers as she identified the Greek chieftains. Who were her brothers?"
-        answer: "DIOSCURI / CASTOR & POLLUX (POLYDEUCES)"
+      - question: 'For whose benefit did Helen identify the Greek chieftains?'
+        answer: 'PRIAM / PODARCES'
+      - question: 'Helen noted the visible absence of her brothers as she identified the Greek chieftains. Who were her brothers?'
+        answer: 'DIOSCURI / CASTOR & POLLUX (POLYDEUCES)'
   - tossup:
-      question: "Translate the following sentence into English: <latin>Fīliae senātōris lūdere in campō volēbant</latin>"
-      answer: "THE SENATOR’S DAUGHTERS WANTED TO PLAY IN THE FIELD"
+      question: 'Translate the following sentence into English: <latin>Fīliae senātōris lūdere in campō volēbant</latin>'
+      answer: 'THE SENATOR’S DAUGHTERS WANTED TO PLAY IN THE FIELD'
     boni:
-      - question: "<latin>Quamquam pluēbat, uxor senātōris cum fīliābus exībat</latin>"
-        answer: "ALTHOUGH IT WAS RAINING, THE SENATOR’S WIFE LEFT WITH THE DAUGHTERS"
-      - question: "<latin>Fīliās fēlīciter rīdentēs audīre possum</latin>"
-        answer: "I CAN HEAR DAUGHTERS LAUGHING HAPPILY"
+      - question: 'Translate the following sentence into English: <latin>Quamquam pluēbat, uxor senātōris cum fīliābus exībat</latin>'
+        answer: 'ALTHOUGH IT WAS RAINING, THE SENATOR’S WIFE LEFT WITH THE DAUGHTERS'
+      - question: 'Translate the following sentence into English: <latin>Fīliās fēlīciter rīdentēs audīre possum</latin>'
+        answer: 'I CAN HEAR DAUGHTERS LAUGHING HAPPILY'
   - tossup:
-      question: "The noun <latin>arma</latin> does NOT agree with which of the following adjectives? <latin>fortia, magna, haec, brevis, vetera</latin>?"
-      answer: "<latin>BREVIS</latin>"
+      question: 'The noun <latin>arma</latin> does NOT agree with which of the following adjectives? <latin>fortia, magna, haec, brevis, vetera</latin>?'
+      answer: '<latin>BREVIS</latin>'
     boni:
-      - question: "The noun <latin>manūs</latin> does NOT agree with which of the following adjectives? <latin>haec, hās, hae, huius</latin>?"
-        answer: "<latin>HAEC</latin>"
-      - question: "Which is the only ONE of the following adjectives that agrees with the noun <latin>canum</latin>? <latin>gravem, parvum, ferōcium, ācre, magnam</latin>?"
-        answer: "<latin>FERŌCIUM</latin>"
+      - question: 'The noun <latin>manūs</latin> does NOT agree with which of the following adjectives? <latin>haec, hās, hae, huius</latin>?'
+        answer: '<latin>HAEC</latin>'
+      - question: 'Which is the only ONE of the following adjectives that agrees with the noun <latin>canum</latin>? <latin>gravem, parvum, ferōcium, ācre, magnam</latin>?'
+        answer: '<latin>FERŌCIUM</latin>'
   - tossup:
-      question: "Whom did Julius Caesar defeat at Munda in 45 BC to eliminate the last of his opposition?"
-      answer: "POMPEY’S SONS / SEXTUS AND GNAEUS POMPEY"
+      question: 'Whom did Julius Caesar defeat at Munda in 45 BC to eliminate the last of his opposition?'
+      answer: 'POMPEY’S SONS / SEXTUS AND GNAEUS POMPEY'
     boni:
-      - question: "Who met with Caesar on his return from Munda and assured Cicero of Caesar’s laudable intentions?"
-        answer: "(M. IUNIUS) BRUTUS"
-      - question: "After Brutus became the <latin>ex officio</latin> leader of the conspiracy against Caesar, whose life did Brutus spare on the Ides of March, 44 BC?"
-        answer: "MARK <emphasis>ANTHONY</emphasis> / MARCUS <emphasis>ANTONIUS</emphasis>"
+      - question: 'Who met with Caesar on his return from Munda and assured Cicero of Caesar’s laudable intentions?'
+        answer: '(M. IUNIUS) BRUTUS'
+      - question: 'After Brutus became the <latin>ex officio</latin> leader of the conspiracy against Caesar, whose life did Brutus spare on the Ides of March, 44 BC?'
+        answer: 'MARC(US) ANTONY / ANTONIUS'
   - tossup:
-      question: "Which of the following English words does NOT derive from a Latin word for an animal: capricious, asinine, equation, bovine, apiary?"
-      answer: "EQUATION"
+      question: 'Which of the following English words does NOT derive from a Latin word for an animal: capricious, asinine, equation, bovine, apiary?'
+      answer: 'EQUATION'
     boni:
-      - question: "From what Latin word with what meaning is “apiary” derived?"
-        answer: "<latin>APIS</latin> - BEE"
-      - question: "From what Latin word with what meaning is “capricious” derived?"
-        answer: "<latin>CAPER / CAPRA</latin> - GOAT"
+      - question: 'From what Latin word with what meaning is “apiary” derived?'
+        answer: '<latin>APIS</latin> - BEE'
+      - question: 'From what Latin word with what meaning is “capricious” derived?'
+        answer: '<latin>CAPER / CAPRA</latin> - GOAT'
   - tossup:
-      question: "During which festival in March did Roman boys officially became men?"
-      answer: "LIBERALIA"
+      question: 'During which festival in March did Roman boys officially became men?'
+      answer: '<latin>LIBERALIA</latin>'
     boni:
-      - question: "What two items made up the <latin>insignia puerītiae</latin>, which a boy gave up on that day?"
-        answer: "BULLA & TOGA PRAETEXTA"
-      - question: "What type of tunic did the young man wear under his new toga virilis?"
-        answer: "TUNICA RECTA"
+      - question: 'What two items made up the <latin>insignia puerītiae</latin>, which a boy gave up on that day?'
+        answer: '<latin>BULLA & TOGA PRAETEXTA</latin>'
+      - question: 'What type of tunic did the young man wear under his new <latin>toga virilis</latin>?'
+        answer: '<latin>TUNICA RECTA</latin>'
   - tossup:
-      question: "What two-headed dog guarded the cattle of Geryon?"
-      answer: "ORTH(R)US"
+      question: 'What two-headed dog guarded the cattle of Geryon?'
+      answer: 'ORTH(R)US'
     boni:
-      - question: "Who were the parents of Orthus, according to Hesiod?"
-        answer: "ECHIDNA & TYPH(A)ON (TYPHOEUS)"
-      - question: "Name a monster offspring of Orthus"
-        answer: "SPHINX (PHIX) / NEMEAN LION"
+      - question: 'Who were the parents of Orthus, according to Hesiod?'
+        answer: 'ECHIDNA & TYPH(A)ON / TYPHOEUS'
+      - question: 'Name a monster offspring of Orthus'
+        answer: 'SPHINX / NEMEAN LION'
   - tossup:
-      question: "Of the Latin words <latin>foris, Graecia, ātrium, rudis,</latin> and <latin>carpentum</latin>, which is described in the following Latin sentence? <latin>Est locus ubi cīvitās antīquior quam Rōma flōruit</latin>"
-      answer: "<latin>GRAECIA</latin>"
+      question: 'Of the Latin words <latin>foris, Graecia, ātrium, rudis,</latin> and <latin>carpentum</latin>, which is described in the following Latin sentence? <latin>Est locus ubi cīvitās antīquior quam Rōma flōruit</latin>'
+      answer: '<latin>GRAECIA</latin>'
     boni:
-      - question: "Est locus ubi compluvium invenītur"
-        answer: "ĀTRIUM"
-      - question: "Gladiātōrī <latin>dabātur quī multās victōriās accumulāverat</latin>"
-        answer: "RUDIS"
+      - question: 'Of the Latin words <latin>foris, Graecia, ātrium, rudis,</latin> and <latin>carpentum</latin>, which is described in the following Latin sentence? Est locus ubi compluvium invenītur'
+        answer: '<latin>ĀTRIUM</latin>'
+      - question: 'Of the Latin words <latin>foris, Graecia, ātrium, rudis,</latin> and <latin>carpentum</latin>, which is described in the following Latin sentence? Gladiātōrī <latin>dabātur quī multās victōriās accumulāverat</latin>'
+        answer: '<latin>RUDIS</latin>'
   - tossup:
-      question: "Letter “E” points to a temple dedicated to which deity?"
-      answer: "VENUS (GENETRIX)"
+      question: 'Letter “E” points to a temple dedicated to which deity?'
+      answer: 'VENUS (GENETRIX)'
     boni:
-      - question: "What building is labeled “A”?"
-        answer: "BASILICA <emphasis>ULPIA</emphasis> OR <emphasis>OF TRAJAN</emphasis>"
-      - question: "Who commissioned the temple labeled “D”?"
-        answer: "NERVA"
+      - question: 'What building is labeled “A”?'
+        answer: 'BASILICA ULPIA / OF TRAJAN'
+      - question: 'Who commissioned the temple labeled “D”?'
+        answer: 'NERVA'
   - tossup:
-      question: "Give the comparative and superlative forms of <latin>multī</latin>"
-      answer: "<latin>PLŪRĒS, PLŪRIMĪ</latin>"
+      question: 'Give the comparative and superlative forms of <latin>multī</latin>'
+      answer: '<latin>PLŪRĒS, PLŪRIMĪ</latin>'
     boni:
-      - question: "... of <latin>bene</latin>"
-        answer: "<latin>MELIUS, OPTIMĒ</latin>"
-      - question: "... of <latin>ēgregia</latin>"
-        answer: "MAGIS ĒGREGIA, MAXIMĒ <latin>ĒGREGIA</latin>"
+      - question: 'Give the comparative and superlative forms of <latin>bene</latin>'
+        answer: '<latin>MELIUS, OPTIMĒ</latin>'
+      - question: 'Give the comparative and superlative forms of <latin>ēgregia</latin>'
+        answer: 'MAGIS ĒGREGIA, MAXIMĒ <latin>ĒGREGIA</latin>'
   - tossup:
-      question: "<latin>Dīc mihi Anglicē tē cantāre velle</latin>"
-      answer: "STUDENT SHOULD SAY, “I WANT TO SING.”"
+      question: '<latin>Dīc mihi Anglicē tē cantāre velle</latin>'
+      answer: 'STUDENT SHOULD SAY, “I WANT TO SING.”'
     boni:
-      - question: "<latin>Cantāte Anglicē \"Stellae nocte sunt magnae et clārae.\"</latin>"
-        answer: "AT LEAST TWO MUST SING \"THE STARS AT NIGHT ARE BIG AND BRIGHT.\" (Any sort of tune will do if the students do not know the song)"
-      - question: "<latin>Nunc Anglicē cantāte, omnēs, \"Dīc, potesne vidēre parvā lūce māne...\"</latin>"
-        answer: "ALL SING IN ENGLISH \"O SAY, CAN YOU SEE BY THE DAWN'S EARLY LIGHT\""
+      - question: '<latin>Cantāte Anglicē "Stellae nocte sunt magnae et clārae."</latin>'
+        answer: 'AT LEAST TWO MUST SING "THE STARS AT NIGHT ARE BIG AND BRIGHT." (Any sort of tune will do if the students do not know the song)'
+      - question: '<latin>Nunc Anglicē cantāte, omnēs, "Dīc, potesne vidēre parvā lūce māne..."</latin>'
+        answer: 'ALL SING IN ENGLISH "O SAY, CAN YOU SEE BY THE DAWN''S EARLY LIGHT"'
   - tossup:
-      question: "Who was the helmsman of the Argo on the first part of its journey to Colchis?"
-      answer: "TIPHYS"
+      question: 'Who was the helmsman of the Argo on the first part of its journey to Colchis?'
+      answer: 'TIPHYS'
     boni:
-      - question: "Who was the only other Argonaut who did not man the oars?"
-        answer: "ORPHEUS"
-      - question: "Name one of the seers on the Argo"
-        answer: "MOPSUS / IDMON"
+      - question: 'Who was the only other Argonaut who did not man the oars?'
+        answer: 'ORPHEUS'
+      - question: 'Name one of the seers on the Argo'
+        answer: 'MOPSUS / IDMON'
   - tossup:
-      question: "Listen carefully to the following passage, which I will read twice, then answer in LATIN the question about it: <latin>Marcus rem mīram duōbus frātribus suīs nārrāvit. Heri cum per viās urbis ambulābat, subitō in viā occurrit serpentī quae tria capita habēbat. “Sed semper fortis sum” inquit Marcus. “Virgā meā serpentem pulsāvī. Ūnō ictū necāta est.</latin>” <latin>Frātrēs Marcī crūdēliter cachinnāvērunt. Quot capita habēbat serpens?</latin>"
-      answer: "TRIA"
+      question: 'Listen carefully to the following passage, which I will read twice, then answer in LATIN the question about it: <latin>Marcus rem mīram duōbus frātribus suīs nārrāvit. Heri cum per viās urbis ambulābat, subitō in viā occurrit serpentī quae tria capita habēbat. “Sed semper fortis sum” inquit Marcus. “Virgā meā serpentem pulsāvī. Ūnō ictū necāta est.</latin>” <latin>Frātrēs Marcī crūdēliter cachinnāvērunt. Quot capita habēbat serpens?</latin>'
+      answer: '<latin>TRIA</latin>'
     boni:
-      - question: "Quō <latin>Marcus serpentem pulsāvit?</latin>"
-        answer: "VIRGĀ <latin>(SUĀ)</latin>"
-      - question: "Quālēs sunt frātrēs Marcī?"
-        answer: "CRŪDĒLĒS"
+      - question: '<latin>Quō Marcus serpentem pulsāvit?</latin>'
+        answer: '<latin>VIRGĀ (SUĀ)</latin>'
+      - question: '<latin>Quālēs sunt frātrēs Marcī</latin>?'
+        answer: '<latin>CRŪDĒLĒS</latin>'
   - tossup:
-      question: "What caused the scar on Odysseus’ thigh?"
-      answer: "A BOAR(ēS TUSK) / HUNTING ACCIDENT"
+      question: 'What caused the scar on Odysseus’ thigh?'
+      answer: "A BOAR('S TUSK) / HUNTING ACCIDENT"
     boni:
-      - question: "Name the person who recognized him because of that scar when he returned to Ithaca?"
-        answer: "EURYCLEIA (HIS CHILDHOOD NURSE)"
-      - question: "What did Euryclea do in her excitement at recognizing Odysseus?"
-        answer: "SHE DROPPED THE BOWL OF WATER WITH WHICH SHE HAD BEEN WASHING HIS FEET"
+      - question: 'Name the person who recognized him because of that scar when he returned to Ithaca?'
+        answer: 'EURYCLEIA (HIS CHILDHOOD NURSE)'
+      - question: 'What did Eurycleia do in her excitement at recognizing Odysseus?'
+        answer: 'SHE DROPPED THE BOWL OF WATER WITH WHICH SHE HAD BEEN WASHING HIS FEET'
   - tossup:
-      question: "Who was the primary deity worshiped at Eleusis?"
-      answer: "DEMETER / CERES"
+      question: 'Who was the primary deity worshiped at Eleusis?'
+      answer: 'DEMETER / CERES'
     boni:
-      - question: "What queen of Eleusis entertained Demeter in her house?"
-        answer: "METAN(E)IRA"
-      - question: "Under what circumstances did Demeter come to Metan(e)ira’s house?"
-        answer: "SHE WAS SEARCHING FOR PERSEPHONE / SHE HAD ABANDONED HER DIVINE DUTY IN ANGER DUE TO PERSEPHONE’S ABDUCTION / SHE WAS GRIEVING FOR THE LOSS OF PERSEPHONE"
+      - question: 'What queen of Eleusis entertained Demeter in her house?'
+        answer: 'METAN(E)IRA'
+      - question: 'Under what circumstances did Demeter come to Metan(e)ira’s house?'
+        answer: 'SHE WAS SEARCHING FOR PERSEPHONE / SHE HAD ABANDONED HER DIVINE DUTY IN ANGER DUE TO PERSEPHONE’S ABDUCTION / SHE WAS GRIEVING FOR THE LOSS OF PERSEPHONE'
   - tossup:
-      question: "Translate the following sentence into Latin: \"I have received two gifts.\""
-      answer: "<latin>DUO DŌNA/ MŪNERA ACCĒPĪ / RECĒPĪ</latin>"
+      question: 'Translate the following sentence into Latin: "I have received two gifts."'
+      answer: '<latin>DUO DŌNA / MŪNERA ACCĒPĪ / RECĒPĪ</latin>'
     boni:
-      - question: "\"I gave one gift to my sister.\""
-        answer: "<latin>ŪNUM (DŌNUM / Ē DŌNĪS / DŌNŌRUM) SORŌRĪ (MEAE) DEDĪ / DŌNĀVĪ</latin>"
-      - question: "\"I will receive more gifts tomorrow.”"
-        answer: "<latin>CRĀS PLŪRA (DŌNA/MŪNERA) RECIPIAM</latin>"
+      - question: 'Translate the following sentence into Latin: "I gave one gift to my sister."'
+        answer: '<latin>ŪNUM (DŌNUM / Ē DŌNĪS / DŌNŌRUM) SORŌRĪ (MEAE) DEDĪ / DŌNĀVĪ</latin>'
+      - question: 'Translate the following sentence into Latin: "I will receive more gifts tomorrow.”'
+        answer: '<latin>CRĀS PLŪRA (DŌNA/MŪNERA) RECIPIAM</latin>'
   - tossup:
-      question: "What two brothers, both victorious generals, were accused by their political enemies of accepting bribes from Antiochus the Great?"
-      answer: "LUCIUS CORNELIUS <emphasis>SCIPIO ASIATICUS</emphasis> / ASIAGENES / -US, AND PUBLIUS CORNELIUS <emphasis>SCIPIO AFRICANUS</emphasis> MAIOR"
+      question: 'What two brothers, both victorious generals, were accused by their political enemies of accepting bribes from Antiochus the Great?'
+      answer: 'LUCIUS CORNELIUS <emphasis>SCIPIO ASIATICUS</emphasis> / ASIAGENES / -US, AND PUBLIUS CORNELIUS <emphasis>SCIPIO AFRICANUS</emphasis> MAIOR'
     boni:
-      - question: "Who was the leader of the political opposition to the Scipios?"
-        answer: "(M. PORCIUS) CATO THE ELDER/PRISCUS/MAIOR/THE CENSOR"
-      - question: "At what battle had Lucius Scipio defeated Antiochus to earn the agnomen Asiaticus?"
-        answer: "MAGNESIA / MT. SIPYLUS"
+      - question: 'Who was the leader of the political opposition to the Scipios?'
+        answer: '(M. PORCIUS) CATO THE ELDER/PRISCUS/MAIOR/THE CENSOR'
+      - question: 'At what battle had Lucius Scipio defeated Antiochus to earn the agnomen Asiaticus?'
+        answer: 'MAGNESIA / MT. SIPYLUS'
   - tossup:
-      question: "Which of the following, if any, is NOT derived from <latin>ambō</latin>? amble, ambiance, ambition, ambiguous?"
-      answer: "AMBLE"
+      question: 'Which of the following, if any, is NOT derived from <latin>ambō</latin>: amble, ambiance, ambition, ambiguous?'
+      answer: 'AMBLE'
     boni:
-      - question: "From what Latin verb, with what meaning, is “amble” derived?"
-        answer: "<latin>AMBULŌ</latin>, WALK"
-      - question: "What derivative of <latin>ambulō</latin> means \"sleepwalker\"?"
-        answer: "SOMNAMBULIST"
+      - question: 'From what Latin verb, with what meaning, is “amble” derived?'
+        answer: '<latin>AMBULŌ</latin>, WALK'
+      - question: 'What derivative of <latin>ambulō</latin> means "sleepwalker"?'
+        answer: 'SOMNAMBULIST'

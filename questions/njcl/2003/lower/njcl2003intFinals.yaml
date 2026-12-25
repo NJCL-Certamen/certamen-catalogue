@@ -4,23 +4,23 @@ division: 'Intermediate'
 round: 'Finals'
 questions:
   - tossup:
-      question: 'What use of the dative case is illustrated in the following Latin sentence: <latin>Pompēius numquam auxiliō fuit</latin>'
+      question: 'What use of the dative case is illustrated in the following Latin sentence: <latin>Pompēius numquam auxiliō fuit</latin>?'
       answer: 'PURPOSE'
     boni:
-      - question: '<latin>Pompeiō in animō est urbem relinquere</latin>'
+      - question: 'What use of the dative case is illustrated in the following Latin sentence: <latin>Pompeiō in animō est urbem relinquere</latin>?'
         answer: 'REFERENCE'
       - question: 'Using the verb <latin>prōsum</latin>, say in Latin, “Running is good for everyone.”'
         answer: '<latin>CURRERE OMNIBUS PRŌDEST</latin>'
   - tossup:
       question: 'Which nephew of Marcus Livius Drusus and extremely staunch opponent of Julius Caesar killed himself after the Battle of Thapsus?'
-      answer: '(M. PORCIUS) CATO THE YOUNGER/ UTICENSIS'
+      answer: '(M. PORCIUS) CATO THE YOUNGER / UTICENSIS'
     boni:
       - question: 'Whom did Cato’s sister marry in 45 BC?'
         answer: '(M. IUNIUS) BRUTUS'
       - question: "What woman was Caesar's mistress, the mother of Brutus, and the step-sister of Cato the Younger?"
         answer: 'SERVILIA'
   - tossup:
-      question: 'What did the following men all have in common? Amphinomus, Demoptolemus, Eurymachus, and Antinous?'
+      question: 'What did the following men all have in common? Amphinomus, Demoptolemus, Eurymachus, and Antinoüs?'
       answer: 'SUITORS OF PENELOPE'
     boni:
       - question: 'Which of those did Odysseus kill first?'
@@ -28,7 +28,7 @@ questions:
       - question: 'Which one was the most reasonable of the suitors?'
         answer: 'AMPHINOMUS'
   - tossup:
-      question: 'Which, if any, of the following English words is not derived from the same Latin verb as the others? secretion, crescent, increase, crew, accrue'
+      question: 'Which, if any, of the following English words is not derived from the same Latin verb as the others: secretion, crescent, increase, crew, accrue?'
       answer: 'SECRETION'
     boni:
       - question: 'What Latin verb with what meaning is at the root of “secretion?”'
@@ -37,7 +37,7 @@ questions:
         answer: 'CRESCENDO'
   - tossup:
       question: 'What title was given to those priests who were in charge of the worship of the emperor?'
-      answer: '(<latin>SĒVIRĪ</latin>) <latin>AUGUSTĀLĒS</latin>'
+      answer: '<latin>(SĒVIRĪ) AUGUSTĀLĒS</latin>'
     boni:
       - question: 'From which social class did most <latin>Augustālēs</latin> come?'
         answer: 'FREEDMEN / <latin>LĪBERTĪ</latin>'
@@ -50,7 +50,7 @@ questions:
       - question: 'What kind of death did Teiresias predict for Odysseus?'
         answer: 'GENTLE / EASY / FROM THE SEA'
       - question: 'Whose ghost refused to speak to Odysseus because the dead man still harbored a grudge against Odysseus?'
-        answer: 'AJAX (GREATER / TELAMONIAN)'
+        answer: 'GREAT(ER) / BIG(GER) / TELAMONIAN / SALAMINIAN AJAX'
   - tossup:
       question: 'Using a participle, translate the following sentence into Latin: The farmers must work'
       answer: '<latin>AGRICOLĪS LABŌRANDUM EST</latin>'
@@ -68,13 +68,13 @@ questions:
       - question: 'How many of Nero’s wives did Nero not kill or have killed?'
         answer: 'ONE'
   - tossup:
-      question: 'Translate the following sentence into English: <latin>Scīvimus nōs quam dīligentissimē labōrāvisse</latin>'
+      question: 'Translate the following sentence into English: <latin>Scīvimus nōs quam dīligentissimē labōrāvisse</latin>.'
       answer: 'WE KNEW (THAT) WE HAD WORKED AS HARD / DILIGENTLY <emphasis>AS POSSIBLE</emphasis>'
     boni:
-      - question: '. . . <latin>Certus sum tē, quī prūdentissimus sīs, hoc respondēre posse</latin>'
-        answer: 'I AM SURE THAT YOU, WHO ARE VERY SMART, CAN ANSWER THIS.'
-      - question: '<latin>Maximē spērāmus nōs hōc certāmine victūrōs esse</latin>'
-        answer: 'WE VERY MUCH/GREATLY HOPE (THAT) WE WILL WIN (IN) THIS CERTAMEN / CONTEST'
+      - question: 'Translate the following sentence into English: <latin>Certus sum tē, quī prūdentissimus sīs, hoc respondēre posse</latin>.'
+        answer: 'I AM SURE THAT YOU, WHO ARE VERY SMART, CAN ANSWER THIS'
+      - question: 'Translate the following sentence into English: <latin>Maximē spērāmus nōs hōc certāmine victūrōs esse</latin>.'
+        answer: 'WE VERY MUCH / GREATLY HOPE (THAT) WE WILL WIN (IN) THIS CERTAMEN / CONTEST'
   - tossup:
       question: 'Listen to the following four Latin statements, one of which I will perform. When you are recognized by the spotter, repeat exactly the statement which describes my actions: <latin>Spectō horologium. Tegō aurēs. Clāmō vehementer. Vehor in equō</latin>. (The moderator shouts to the audience.)'
       answer: '<latin>CLĀMŌ VEHEMENTER</latin>'
@@ -84,11 +84,11 @@ questions:
       - question: '<latin>Surgite et hortāminī spectātōrēs ut plaudant.</latin>'
         answer: 'MORE THAN ONE STUDENT SHOULD ENCOURAGE THE AUDIENCE TO APPLAUD'
   - tossup:
-      question: 'Name the wild pig which ravaged the Isthmus of Corinth until it was killed by Theseus'
-      answer: 'PHAEA/ CROMMYONIAN SOW'
+      question: 'Name the wild pig which ravaged the Isthmus of Corinth until it was killed by Theseus.'
+      answer: 'PHAEA / CROMMYONIAN SOW'
     boni:
       - question: 'By what other name was it known?'
-        answer: 'PHAEA/ CROMMYONIAN SOW'
+        answer: 'PHAEA / CROMMYONIAN SOW'
       - question: 'Who were the sow’s parents?'
         answer: 'TYPHON AND ECHIDNA'
   - tossup:
@@ -96,20 +96,20 @@ questions:
       answer: '<latin>MĀTŪRŌ / ACCELERŌ / FESTĪNŌ/ PRAECIPITŌ / INCITŌ / CONTENDŌ / CURRŌ / AGŌ / RUŌ / RAPIŌ</latin>'
     boni:
       - question: 'Give a one-word synonym for the verb <latin>secō</latin>'
-        answer: '<latin>CAEDŌ / SCINDŌ / INTER-(IN-/SUC-/-OC) CĪDŌ / INTERFICIŌ / NECŌ</latin>'
+        answer: '<latin>CAEDŌ / SCINDŌ / INTER-/IN-/SUC-/OC-CĪDŌ / INTERFICIŌ / NECŌ</latin>'
       - question: 'Give a one-word synonym for the adjective <latin>vērus</latin>.'
         answer: '<latin>SINCĒRUS / VĒRAX / RECTUS / GENUĪNUS / FĪDUS / SOLIDUS / CERTUS / HONESTUS / GERMĀNUS / GENUĪNUS / AUTHENTICUS / DECŌRUS / APERTUS</latin>'
   - tossup:
-      question: 'Listen carefully to the following passage, which I will read twice; then answer in ENGLISH the question about it: <latin>Gnaeus Iūlius Agricola prōvinciae praefectus est. Quamquam reī mīlitāris perītus erat, artibus pācis magis quam bellī Britanniam regere voluit. Itaque per eās partēs insulae quae iam erant pācātae instituit artēs, linguam et mōrēs Rōmānōrum.</latin>  How did Agricola prefer to govern his province?'
-      answer: 'WITH THE ARTS OF PEACE/ PEACEFULLY'
+      question: 'Listen carefully to the following passage, which I will read twice; then answer in ENGLISH the question about it: <latin>Gnaeus Iūlius Agricola prōvinciae praefectus est. Quamquam reī mīlitāris perītus erat, artibus pācis magis quam bellī Britanniam regere voluit. Itaque per eās partēs insulae quae iam erant pācātae instituit artēs, linguam et mōrēs Rōmānōrum.</latin> How did Agricola prefer to govern his province?'
+      answer: 'WITH THE ARTS OF PEACE / PEACEFULLY'
     boni:
       - question: 'Where did Agricola concentrate his efforts?'
         answer: 'IN ALREADY PACIFIED AREAS (OF THE ISLAND)'
       - question: 'What three special attempts at Romanization did he make in those areas?'
-        answer: 'ARTS/ SKILLS, LANGUAGE, & CUSTOMS'
+        answer: 'ARTS / SKILLS, LANGUAGE, & CUSTOMS'
   - tossup:
-      question: 'For the verb <latin>oblīvīscor</latin> give the second person singular, present indicative'
-      answer: '<latin>OBLĪVĪSCERIS/ OBLĪVĪSCERE</latin>'
+      question: 'For the verb <latin>oblīvīscor</latin> give the second person singular, present indicative.'
+      answer: '<latin>OBLĪVĪSCERIS / OBLĪVĪSCERE</latin>'
     boni:
       - question: 'Change <latin>oblīvīsceris</latin> to the future tense'
         answer: '<latin>OBLĪVĪSCĒRIS / OBLĪVĪSCĒRE</latin>'
@@ -135,7 +135,7 @@ questions:
       question: 'What are the two Latin roots and their meanings at the root of “solstice?”'
       answer: '<latin>SŌL</latin> / SUN & <latin>STŌ</latin> (STARE) / STAND'
     boni:
-      - question: 'Which, if any, of these words is not derived from <latin>stō, stāre</latin>? stanchion, destitute, staid, obstacle, arrest'
+      - question: 'Which, if any, of these words is not derived from <latin>stō, stāre</latin>: stanchion, destitute, staid, obstacle, arrest?'
         answer: 'NONE'
       - question: 'What derivative of <latin>stō, stāre</latin> means “to stop the flow of blood?”'
         answer: 'STA(U)NCH'
